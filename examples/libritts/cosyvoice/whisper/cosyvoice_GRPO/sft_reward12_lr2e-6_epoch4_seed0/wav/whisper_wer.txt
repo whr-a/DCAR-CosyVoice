@@ -1,0 +1,3501 @@
+for utt 7021_85628_000009_000000
+WER = 31.25 %; # SUB = 4; # DEL = 1; # INS = 0
+============ GT ===============
+let us swap caps he said and i will give you my jack knife to boot
+============ ASR =============
+that is slough caps he said and i will give you my jackknife to boot
+
+for utt 7729_102255_000028_000008
+WER = 30.00 %; # SUB = 3; # DEL = 0; # INS = 0
+============ GT ===============
+their assumed character changed with their changing opportunities or necessities
+============ ASR =============
+they assume character change with their changing opportunities or necessities
+
+for utt 2300_131720_000039_000007
+WER = 26.67 %; # SUB = 2; # DEL = 0; # INS = 2
+============ GT ===============
+we had 2 wire underground feeders sent without any plans or specifications for their installation
+============ ASR =============
+we had 2 wire underground feeders sent without any plans or pond for tation for their insulation
+
+for utt 237_134500_000032_000001
+WER = 26.32 %; # SUB = 3; # DEL = 2; # INS = 0
+============ GT ===============
+i wish you were not so restless and did not get so worked up over things she said sadly
+============ ASR =============
+0 she were not so restless and did not get so top over things she said sadly
+
+for utt 237_134500_000022_000000
+WER = 22.22 %; # SUB = 4; # DEL = 0; # INS = 0
+============ GT ===============
+0 emil you know what i mean marie tossed her head impatiently does she really care about him
+============ ASR =============
+0 emile you know what i mean marie tossed to hayden patiently does she really care about him
+
+for utt 4507_16021_000028_000004
+WER = 21.43 %; # SUB = 2; # DEL = 1; # INS = 0
+============ GT ===============
+does any one think that alighieri has any fewer things to say than machiavelli
+============ ASR =============
+does anyone think that olaire has any fewer things to say than machiavelli
+
+for utt 6829_68771_000010_000007
+WER = 21.43 %; # SUB = 2; # DEL = 0; # INS = 1
+============ GT ===============
+this trading votes which was often done was considered by the politicians quite legitimate
+============ ASR =============
+the stir jibbing votes which was often done was considered by the politicians quite legitimate
+
+for utt 237_126133_000028_000000
+WER = 20.00 %; # SUB = 3; # DEL = 1; # INS = 0
+============ GT ===============
+is her name phronsie put in dick unwilling to be left out and not thinking of anything else to ask
+============ ASR =============
+is her name frenzy would indic unwilling to be left out and not thinking of anything else to ask
+
+for utt 5683_32879_000040_000000
+WER = 20.00 %; # SUB = 1; # DEL = 0; # INS = 2
+============ GT ===============
+dorcas you are changed have i lost your love for asking so poor a kindness
+============ ASR =============
+dook kai su you are changed have i lost your love for asking so poor a kindness
+
+for utt 1995_1826_000016_000011
+WER = 17.65 %; # SUB = 2; # DEL = 0; # INS = 1
+============ GT ===============
+she wanted a glance of the new books and periodicals and talk of great philanthropies and reforms
+============ ASR =============
+she wanted a glance of the new books and periodicals and a talk of grateful interprets and reforms
+
+for utt 4446_2273_000043_000002
+WER = 17.65 %; # SUB = 3; # DEL = 0; # INS = 0
+============ GT ===============
+most actresses nowadays learn to sing properly so i tried a master but he confused me just
+============ ASR =============
+most actresses nowadays yearn to sing properly so i try to master but he confused me just
+
+for utt 4992_41797_000026_000000
+WER = 17.65 %; # SUB = 2; # DEL = 1; # INS = 0
+============ GT ===============
+have you ever lifted a stone and seen the pale yellow stunted shoots of grass under it
+============ ASR =============
+habby over lifted a stone and seen the pale yellow stunted shoots of grass under it
+
+for utt 4507_16021_000037_000001
+WER = 16.67 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+in this world evidently the vestibule of another there are no fortunate
+============ ASR =============
+in this world evidently the vestive wool of another there are no fortunate
+
+for utt 7127_75946_000040_000004
+WER = 16.67 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+the music hautboys flutes and viols was delightfully descriptive of rural delights
+============ ASR =============
+the music hot boys flutes and viols was delightfully descriptive of rural delights
+
+for utt 7729_102255_000036_000005
+WER = 16.67 %; # SUB = 2; # DEL = 1; # INS = 0
+============ GT ===============
+the inmates being removed at the appointed hour a few cannon balls were fired through the stone walls
+============ ASR =============
+the inmates being removed at the appointed hour a few cannonballs were fired to the stone walls
+
+for utt 1995_1837_000011_000002
+WER = 15.79 %; # SUB = 2; # DEL = 0; # INS = 1
+============ GT ===============
+perhaps if the water had but drained from the cotton it was so strong and tall but p shaw
+============ ASR =============
+or perhaps if the water had but drained from the cotton it was so strong and tall but be sure
+
+for utt 4446_2271_000022_000010
+WER = 15.79 %; # SUB = 0; # DEL = 0; # INS = 3
+============ GT ===============
+i should torture myself i could not help it after that it was easy to forget actually to forget
+============ ASR =============
+i should torture myself i could not help it after that it was easy to forget actually to forget actually to forget
+
+for utt 7729_102255_000012_000011
+WER = 15.38 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+the missouri backwoods men manifested an almost incredible interest in this wonderful gun
+============ ASR =============
+the missouri backwoodsmen manifested an almost incredible interest in this wonderful gun
+
+for utt 7729_102255_000035_000006
+WER = 15.38 %; # SUB = 0; # DEL = 0; # INS = 2
+============ GT ===============
+the military force partly rabble partly organized had meanwhile moved into the town
+============ ASR =============
+the military force partly rabble partly rabble partly organized had meanwhile moved into the town
+
+for utt 4446_2275_000001_000001
+WER = 15.00 %; # SUB = 2; # DEL = 0; # INS = 1
+============ GT ===============
+the stop at queenstown the tedious passage up the mersey were things that he noted dimly through his growing impatience
+============ ASR =============
+the stop at queenstown the tedious passage up the mercy were things that he had noted dimly through its growing impatience
+
+for utt 5142_33396_000053_000000
+WER = 15.00 %; # SUB = 2; # DEL = 1; # INS = 0
+============ GT ===============
+well after we had been there for a long time hakon came in to the feast one night and said
+============ ASR =============
+well after we had been there for a long time haggon came into the feast one night and said
+
+for utt 1089_134691_000049_000002
+WER = 14.29 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+to live to err to fall to triumph to recreate life out of life
+============ ASR =============
+to live to err to fall to triumph to a sleety life out of life
+
+for utt 121_121726_000025_000001
+WER = 14.29 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+once held by hobson and dewey now carried by mother eddy and brother dowie
+============ ASR =============
+once held by hobson and dewey now carried by mother eddie and brother derry
+
+for utt 1580_141083_000081_000003
+WER = 14.29 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+his father was the notorious sir jabez gilchrist who ruined himself on the turf
+============ ASR =============
+his father was the notorious sir j bez gilchrist who ruined himself on the turf
+
+for utt 3570_5694_000007_000005
+WER = 14.29 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+infirmities induced by over indulgence are among some peoples freely recognized as manly attributes
+============ ASR =============
+infirmities induced by overindulgence are among some peoples freely recognized as manly attributes
+
+for utt 260_123440_000018_000002
+WER = 13.33 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+that will be a queer thing to be sure however everything is queer to day
+============ ASR =============
+that will be a queer thing to be sure however everything is queer today
+
+for utt 4970_29093_000050_000006
+WER = 13.33 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+if he was unsuccessful or if he never returned perhaps it would be as well
+============ ASR =============
+if he was unsuccessful or if he never returned perhaps it would be his will
+
+for utt 7127_75946_000058_000000
+WER = 13.33 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+every word fell distinctly in perfect harmony and eloquence upon louis the 14th is ears
+============ ASR =============
+every word fell distinctly in perfect harmony and eloquence upon louis xiv is ears
+
+for utt 237_126133_000034_000000
+WER = 12.50 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+i know gasped polly controlling her sobs i will not only i can not thank you
+============ ASR =============
+i know gasped polly controlling her sobs i want only i can not thank you
+
+for utt 237_134493_000011_000000
+WER = 12.50 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+lots of the bohemian boys at the university are said emil taking up his scythe again
+============ ASR =============
+lots of the bohemian boys at the university are said emile taking up his skied again
+
+for utt 2830_3979_000018_000002
+WER = 12.50 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+in his table talks the saying is recorded the epistle to the galatians is my epistle
+============ ASR =============
+in his table talks the sayings recorded the epistle to the galatians is my epistle
+
+for utt 7127_75947_000006_000009
+WER = 12.50 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+de guiche observing that she was alone near a thicket constructed of painted cloth approached her
+============ ASR =============
+yagish observing that she was alone near a thicket constructed of painted cloth approached her
+
+for utt 1995_1837_000012_000003
+WER = 11.76 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+the rain drops were still dripping and gleaming from the trees flashing back the heavy yellow sunlight
+============ ASR =============
+the raindrops were still dripping and gleaming from the trees flashing back the heavy yellow sunlight
+
+for utt 5683_32865_000006_000000
+WER = 11.76 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+the church yard meteor expired there was nothing in a moment but his ordinary smile of recognition
+============ ASR =============
+the churchyard meteor expired there was nothing in a moment but his ordinary smile of recognition
+
+for utt 8230_279154_000002_000000
+WER = 11.76 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+memory which we are to consider to day introduces us to knowledge in one of its forms
+============ ASR =============
+memory which we are to consider today introduces us to knowledge in one of its forms
+
+for utt 8555_284447_000012_000001
+WER = 11.76 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+no one could see her so no one not even cap n bill knew she was there
+============ ASR =============
+no one could see her so no one not even captain bill knew she was there
+
+for utt 5142_36377_000010_000006
+WER = 11.54 %; # SUB = 3; # DEL = 0; # INS = 0
+============ GT ===============
+they pointedly drew back from john jago as he approached the empty chair next to me and moved round to the opposite side of the table
+============ ASR =============
+they pointed ledger back from john jaggo as he approached the empty chair next to me and moved round to the opposite side of the table
+
+for utt 1995_1836_000019_000000
+WER = 11.11 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+but cresswell added significantly capacity differs enormously between races
+============ ASR =============
+but creswell added significantly capacity differs enormously between races
+
+for utt 260_123286_000031_000003
+WER = 11.11 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+they possessed a perfect organization gigantic proportions prodigious strength
+============ ASR =============
+they possessed a perfect organization gigantic passions prodigious strength
+
+for utt 260_123440_000024_000002
+WER = 11.11 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+our family always hated cats nasty low vulgar things
+============ ASR =============
+our family always hatted cats nasty low vulgar things
+
+for utt 2830_3979_000018_000006
+WER = 11.11 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+the lectures which are preserved in the works herewith submitted to the american public were delivered in 1531
+============ ASR =============
+the lectures which are preserved in the works he was submitted to the american public were delivered in 1531
+
+for utt 4446_2275_000023_000000
+WER = 11.11 %; # SUB = 2; # DEL = 1; # INS = 0
+============ GT ===============
+could you could you sit down and talk about it quietly bartley as if i were a friend and not some one who had to be defied
+============ ASR =============
+could you could you sit down and talk about it quietly bartley as if i were a friend and not someone who went to be defied
+
+for utt 8230_279154_000004_000009
+WER = 11.11 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+in this way the whole status of images as copies is bound up with the analysis of memory
+============ ASR =============
+in this way the whole status of the images as copious is bound up with the analysis of memory
+
+for utt 237_134493_000013_000001
+WER = 10.53 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+0 there is no denying you are a spunky little bunch you czechs he called back over his shoulder
+============ ASR =============
+0 there is no denying you are a spunky little bunch of feuds he called back over his shoulder
+
+for utt 4446_2273_000035_000003
+WER = 10.53 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+they went home sadly with the lilacs back to the rue saint jacques walking very slowly arm in arm
+============ ASR =============
+they went home sadly with the lilacs back to the roussaint jacques walking very slowly arm in arm
+
+for utt 7176_88083_000013_000002
+WER = 10.53 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+happily for him he on his part caught sight of the hawk and dropped like lead into the torrent
+============ ASR =============
+eppley for him he on his part caught sight of the hawk and dropped like laid into the torrent
+
+for utt 8555_284447_000064_000000
+WER = 10.53 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+you will take it easy cause you can not help yourself said cap n bill what next queen trot
+============ ASR =============
+you will take it easy cause you can not help yourself said captain bill what next queen trot
+
+for utt 237_126133_000021_000000
+WER = 10.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+at this the bundle opened suddenly and out popped phronsie
+============ ASR =============
+at this the bundle opened suddenly and out popped fronzy
+
+for utt 4446_2273_000015_000003
+WER = 10.00 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+he is that gifted you know but he will drink and loses more good engagements than other fellows ever get
+============ ASR =============
+he is that gifted you know but he will drink and lose his more good engagements than other fellows ever get
+
+for utt 8555_284447_000033_000003
+WER = 10.00 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+go and capture the 1st living creature you see and bring him here to be patched to cap n bill
+============ ASR =============
+go and capture the 1st living creature you see and bring him here to be patched to captain bill
+
+for utt 1284_1181_000027_000000
+WER = 9.52 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+this powder must not be used before to morrow morning but i think it is now cool enough to be bottled
+============ ASR =============
+this powder must not be used before tomorrow morning but i think it is now cool enough to be bottled
+
+for utt 3570_5695_000005_000004
+WER = 9.52 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+the question is which of the 2 methods will most effectively reach the persons whose convictions it is desired to affect
+============ ASR =============
+the question is which of the 2 mifits will most effectively reach the persons his convictions it is desired to affect
+
+for utt 6829_68769_000091_000001
+WER = 9.52 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+give me a check for a 150 and i will turn over to you the forged check and quash further proceedings
+============ ASR =============
+give me a check for 150 and i will turn over to you the forged check and clash further proceedings
+
+for utt 7021_79730_000053_000000
+WER = 9.52 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+in respect to her statement that she was going to the doctor is it may or may not have been true
+============ ASR =============
+in respect to her statement that she was going to the doctors it may or may not have been true
+
+for utt 7176_92135_000012_000003
+WER = 9.52 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+of course a really good actor can often give a clue to the feelings of a character simply by facial expression
+============ ASR =============
+of course a really good actor can often give a kludge the feelings of a character simply by facial expression
+
+for utt 3575_170457_000010_000007
+WER = 9.09 %; # SUB = 1; # DEL = 0; # INS = 1
+============ GT ===============
+at 1st i could not say thy will be done i felt rebellious but i knew it was wrong to feel so
+============ ASR =============
+at 1st i could not say that i will be done i felt rebellious but i knew it was wrong to feel so
+
+for utt 8555_284447_000048_000000
+WER = 8.70 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+when all was in readiness the king pulled the cord a 2nd time and trot at the same instant pulled upon her rope
+============ ASR =============
+when all was in readiness the king pulled the cord a 2nd time in trot at the same instant told upon her rope
+
+for utt 237_134500_000023_000000
+WER = 8.33 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+who alexandra emil laughed and thrust his hands into his trousers pockets
+============ ASR =============
+who alexandra emile laughed and thrust his hands into his trousers pockets
+
+for utt 7176_92135_000004_000002
+WER = 8.33 %; # SUB = 2; # DEL = 0; # INS = 0
+============ GT ===============
+it was an unsatisfying life and when rash acquaintances asked him what he did he used to say that he was for the bar
+============ ASR =============
+it was an unsatisfying life and when rasha quinces asked him what he did he used to say that he was for the bar
+
+for utt 908_31957_000019_000001
+WER = 8.33 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+dearest teach me so to pour out gratitude as thou dost good
+============ ASR =============
+dearest teach me so to pour out gratitude thou dost good
+
+for utt 1089_134691_000006_000000
+WER = 7.69 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+whose feet are as the feet of harts and underneath the everlasting arms
+============ ASR =============
+whose feet are as the feet of hearts and underneath the everlasting arms
+
+for utt 121_127105_000033_000000
+WER = 7.69 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+the story will not tell said douglas not in any literal vulgar way
+============ ASR =============
+story will not tell said douglas not in any literal vulgar way
+
+for utt 237_126133_000046_000000
+WER = 7.69 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+0 phronsie cried polly turning around at the last words how could you
+============ ASR =============
+0 fronzie cried polly turning around at the last words how could you
+
+for utt 5683_32865_000021_000001
+WER = 7.69 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i see to be sure really wylder it does your taste infinite credit
+============ ASR =============
+i see to be sure really wilder it does your taste infinite credit
+
+for utt 121_121726_000005_000001
+WER = 7.14 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the beggar is plea the politician is scepter and the drummer is ablest assistant
+============ ASR =============
+the beggar is plea the politician is scepter and the drummer is ableist assistant
+
+for utt 1995_1837_000021_000002
+WER = 7.14 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the sun the swamp then finding all well she closed her eyes and slept
+============ ASR =============
+the sun the swamp then finding all while she closed her eyes and slept
+
+for utt 2300_131720_000034_000005
+WER = 7.14 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+one evening there came a sudden flash of fire and a spluttering sizzling noise
+============ ASR =============
+one evening there came a sudden flash of fire and a splattering sizzling noise
+
+for utt 3570_5695_000001_000001
+WER = 7.14 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+it is a fact of common observance that in this lower middle class there is no pretense of leisure on the part of the head of the household
+============ ASR =============
+it is effect of common observance that in this lower middle class there is no pretense of leisure on the part of the head of the household
+
+for utt 4446_2273_000014_000001
+WER = 7.14 %; # SUB = 1; # DEL = 1; # INS = 0
+============ GT ===============
+i can not tell you how glad i am to have you so pretty and comfortable here and to hear every one saying such nice things about you
+============ ASR =============
+i can not tell you how glad i am to have you so pretty and comfortable here and to hear everyone saying such nice things about you
+
+for utt 4970_29095_000018_000002
+WER = 7.14 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+and the lectures and the dissecting rooms has thee thought of the dissecting rooms
+============ ASR =============
+and the lectures and the dissecting rooms has be thought of the dissecting rooms
+
+for utt 4992_41806_000020_000001
+WER = 7.14 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+thou who settest the solitary in families bless the life that is sheltered here
+============ ASR =============
+thou who sittest the solitary in families bless the life that is sheltered here
+
+for utt 1188_133604_000028_000003
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+george of carpaccio at venice are all that i can name myself of great works
+============ ASR =============
+george of carbacchio at venice are all that i can name myself of great works
+
+for utt 2300_131720_000003_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it went into service august 15th 1882 about 3 weeks before the pearl street station
+============ ASR =============
+it went into service august 15 1882 about 3 weeks before the pearl street station
+
+for utt 3570_5694_000013_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+this differentiation is furthered by the inheritance of wealth and the consequent inheritance of gentility
+============ ASR =============
+this deferitation is furthered by the inheritance of wealth and the consequent inheritance of gentility
+
+for utt 5683_32865_000022_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i am glad you like it says wylder chuckling benignantly on it over his shoulder
+============ ASR =============
+i am glad you like it says welder chuckling benignantly on it over his shoulder
+
+for utt 5683_32879_000015_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+rachel is pale and sharpened features and dilated eye struck her with a painful surprise
+============ ASR =============
+rachel is pale and sharpened features and dilated eyes struck her with a painful surprise
+
+for utt 7127_75946_000041_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the applause continued so long that the comte had ample leisure to join the king
+============ ASR =============
+the applause continued so long that the count had ample leisure to join the king
+
+for utt 7729_102255_000035_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+he continued his pretended search and to give color to his errand made 2 arrests
+============ ASR =============
+he continued his pretended search and to give color to his errand made 2 revests
+
+for utt 8455_210777_000053_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+lieutenant crosstrees has sealed orders and is practically acquainted with the mechanism of the gun
+============ ASR =============
+lieutenant crostres has sealed orders and is practically acquainted with the mechanism of the gun
+
+for utt 8463_287645_000024_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+when asked what 1st prompted him to seek his freedom he replied 0 my senses
+============ ASR =============
+when asked what 1st prompted him to seek his freedom he replied 0 my stances
+
+for utt 8463_294825_000018_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the poles were quashed with a violence that appalled not only verne but all europe
+============ ASR =============
+the poles were quashed with a violence that appalled not only verney but all europe
+
+for utt 8463_294825_000030_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+because as that time cover story suggests we still have not caught up with verne
+============ ASR =============
+because as that time cover story suggests we still have not caught up with vern
+
+for utt 8463_294825_000030_000001
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+even in our era of satellite dishes and video games the seas keep their secrets
+============ ASR =============
+even in our era of satellite dishes and albizam games the seas keep their secrets
+
+for utt 8555_284447_000008_000000
+WER = 6.67 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+so ho roared the monarch you thought you could defy me earth clod did you
+============ ASR =============
+so ho roared the monarch you thought you could defy me earth cloud did you
+
+for utt 1089_134686_000028_000004
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+mass will be on saturday morning at 90 clock and general communion for the whole college
+============ ASR =============
+mass will be on saturday morning at 90 clock in general communion for the whole college
+
+for utt 1089_134691_000015_000000
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+a veiled sunlight lit up faintly the gray sheet of water where the river was embayed
+============ ASR =============
+a veiled sunlight lit up faintly the gray sheet of water where the river was imbued
+
+for utt 1320_122612_000006_000004
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+at last the scout spoke in english and at once explained the embarrassment of their situation
+============ ASR =============
+at last the scouts spoke in english and at once explained the embarrassment of their situation
+
+for utt 2300_131720_000019_000001
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+at this time and long after all arc lighting was done on a flat rate basis
+============ ASR =============
+at this time and long after all arc lighting was done on a flat rate maces
+
+for utt 237_134493_000021_000003
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+there was something individual about the great farm a most unusual trimness and care for detail
+============ ASR =============
+there was something individual about the great farm a most unusual trimness in care for detail
+
+for utt 237_134500_000001_000002
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+one of the goulds was getting a divorce and frank took it as a personal affront
+============ ASR =============
+one of the girls was getting a divorce and frank took it as a personal affront
+
+for utt 237_134500_000031_000000
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+and there are so many many things i can not do emil echoed her tone sarcastically
+============ ASR =============
+and there are so many many things i can not do emile echoed her tone sarcastically
+
+for utt 3729_6852_000008_000001
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+she held her tongue but from that time she told everybody that i was an impostor
+============ ASR =============
+she held her tongue but from that time she told everybody that i was an imposter
+
+for utt 4992_23283_000033_000000
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+my lord miss milner is taste is not a depraved one it is but too refined
+============ ASR =============
+my lord miss miller is taste is not a depraved one it is but too refined
+
+for utt 5683_32865_000028_000000
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+wylder was laughing rather redly with the upper part of his face very surly i thought
+============ ASR =============
+walder was laughing rather redly with the upper part of his face very surly i thought
+
+for utt 672_122797_000002_000002
+WER = 6.25 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+what a nice little fir but this was what the tree could not bear to hear
+============ ASR =============
+what a nice little fur but this was what the tree could not bear to hear
+
+for utt 1188_133604_000061_000006
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it has no beauty whatsoever no specialty of picturesqueness and all its lines are cramped and poor
+============ ASR =============
+it has no beauty whatsoever no specialty of picturesqueness on all its lines are cramped and poor
+
+for utt 237_134500_000015_000000
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+that is a poor saying said emil stooping over to wipe his hands in the wet grass
+============ ASR =============
+that is a poor saying said emile stooping over to wipe his hands in the wet grass
+
+for utt 4446_2275_000009_000001
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+she looked at his heavy shoulders and big determined head thrust forward like a catapult in leash
+============ ASR =============
+she looked at his heavy shoulders and big determined head thrust forward like a catapult and leash
+
+for utt 4446_2275_000018_000000
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it it has not always made you miserable has it her eyelids fell and her lips quivered
+============ ASR =============
+yet it has not always made you miserable has it her eyelids fell and her lips quivered
+
+for utt 4970_29093_000020_000001
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it seemed to him that the newspaper managers did not want genius but mere plodding and grubbing
+============ ASR =============
+it seemed to him that the newspaper managers did not want genius but mere plotting and grubbing
+
+for utt 7021_85628_000021_000001
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+for like as not they must have thought him a prince when they saw his fine cap
+============ ASR =============
+far like as not they must have thought him a prince when they saw his fine cap
+
+for utt 7176_88083_000004_000002
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+here where the north fork stream fell into the ottanoonsis was a resort exactly to his liking
+============ ASR =============
+here where the north fork stream fell into the autonuntus was a resort exactly to his liking
+
+for utt 7729_102255_000016_000008
+WER = 5.88 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the forces of the lecompton camp fully understand the plot and will fight under the same banner
+============ ASR =============
+the forces of the leconten camp fully understand the plot and will fight under the same banner
+
+for utt 1580_141083_000070_000000
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+lattice paned lead framework 3 separate windows one swinging on hinge and large enough to admit a man
+============ ASR =============
+lattice paned ludd framework 3 separate windows one swinging on hinge and large enough to admit a man
+
+for utt 2300_131720_000008_000007
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i requested him to make a sheet brass oil cup and solder it to the base i had
+============ ASR =============
+i requested him to make a sheet brass oil cup and solid it to the base i had
+
+for utt 4446_2273_000003_000003
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+on thursday afternoon he cut short a committee meeting jumped into a hansom and drove to bedford square
+============ ASR =============
+on thursday afternoon he cut short a committee meeting jumped into a handsome and drove to bedford square
+
+for utt 4970_29093_000044_000002
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+happy youth that is ready to pack its valise and start for cathay on an hour is notice
+============ ASR =============
+happy oopth that is ready to pack its valise and start for cathay on an hour is notice
+
+for utt 4992_41806_000010_000001
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+then nancy handed peter a loosely bound sheaf saying to light this fire i give you a torch
+============ ASR =============
+then nancy handed peter a loosely bound sheave saying to light this fire i give you a torch
+
+for utt 4992_41806_000034_000004
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+mother carey played the dear old common meter tune and the voices rang out in whittier is hymn
+============ ASR =============
+mother carrie played the dear old common meter tune and the voices rang out in whittier is hymn
+
+for utt 5683_32866_000028_000000
+WER = 5.56 %; # SUB = 0; # DEL = 0; # INS = 1
+============ GT ===============
+it is very happy for her at least they are not said rachel and a long silence ensued
+============ ASR =============
+it is very happy for her at least that they are not said rachel and a long silence ensued
+
+for utt 7127_75946_000033_000000
+WER = 5.56 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+i reserve your services for a better occasion and believe me they will only be the better appreciated
+============ ASR =============
+i reserve your services for better occasion and believe me they will only be the better appreciated
+
+for utt 7176_88083_000010_000002
+WER = 5.56 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+for all its appalling speed the sound of his flight was nothing more than a strong pulsating hiss
+============ ASR =============
+for all its appalling speed the sound of his flight was nothing more than the strong pulsating hiss
+
+for utt 2300_131720_000032_000005
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the investors in the enterprise were ready and anxious to meet the extra cost of putting the wires underground
+============ ASR =============
+the oingants in the enterprise were ready and anxious to meet the extra cost of putting the wires underground
+
+for utt 237_126133_000024_000000
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+are not you glad i have come polly asked phronsie with her little face close to polly is own
+============ ASR =============
+are not you glad i have come polly asked fronzie with her little face close to polly is own
+
+for utt 237_134500_000003_000004
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+frank and lou bergson had very similar ideas and they were 2 of the political agitators of the county
+============ ASR =============
+frank and lou berkson had very similar ideas and they were 2 of the political agitators of the county
+
+for utt 4446_2273_000018_000000
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it was a tiny room hung all round with french prints above which ran a shelf full of china
+============ ASR =============
+it was a tiny room hung all round with french prints above which ran a shell full of china
+
+for utt 5683_32865_000045_000000
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i believe charlie he recommenced suddenly there is not such an unnatural family on record as ours is there
+============ ASR =============
+i believe charlie he recommends suddenly there is not such an unnatural family on record as ours is there
+
+for utt 7176_88083_000018_000000
+WER = 5.26 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+a few yards further on the torrent fell seething over a long ledge into a pool of brief quiet
+============ ASR =============
+a few yards further on the torrent fell seeding over a long ledge into a pool of brief quiet
+
+for utt 1284_1180_000020_000000
+WER = 5.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i never knew i was called the unlucky said ojo soberly but it is really a good name for me
+============ ASR =============
+i never knew i was called the unlucky said ojo soperly but it is really a good name for me
+
+for utt 1580_141083_000008_000004
+WER = 5.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i had however promised to take tea in a friend is rooms so i left the proof upon my desk
+============ ASR =============
+i had however promised to take tea in a friend is room so i left the proof upon my desk
+
+for utt 4077_13754_000023_000004
+WER = 5.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+its creed provides for the protection of all men in their rights of worship according to the dictates of conscience
+============ ASR =============
+its creed provides for the protection of all men and their rights of worship according to the dictates of conscience
+
+for utt 4970_29093_000028_000000
+WER = 5.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+it was in this time of rather impatient waiting that philip was one morning walking down broadway with henry brierly
+============ ASR =============
+it was in this time of rather impatient waiting that philip was one morning walking down broadway with henry brierley
+
+for utt 5683_32865_000038_000002
+WER = 5.00 %; # SUB = 0; # DEL = 0; # INS = 1
+============ GT ===============
+i took a dislike to him at 1st sight long ago and that never happened me but i was right
+============ ASR =============
+i took a dislike to him at 1st sight long ago and that never happened to me but i was right
+
+for utt 8463_294828_000021_000000
+WER = 5.00 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+the lad was 30 years old and his age to that of his employer was as 15 is to 20
+============ ASR =============
+the lad was 30 years old and his age to that of his employer was as 15 as to 20
+
+for utt 1580_141084_000069_000001
+WER = 4.76 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+he was a fine figure of a man tall lithe and agile with a springy step and a pleasant open face
+============ ASR =============
+he was a fine figure of a man tall light and agile with a springy step and a pleasant open face
+
+for utt 4446_2271_000023_000011
+WER = 4.76 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i should not wonder but they have probably spoiled her so that she would be tiresome if one met her again
+============ ASR =============
+i should not wonder that they have probably spoiled her so that she would be tiresome if one met her again
+
+for utt 237_134500_000014_000002
+WER = 4.55 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+i am a good catholic but i think i could get along with caring for trees if i had not anything else
+============ ASR =============
+i am a good catholic but i think i could along with caring for trees if i had not anything else
+
+for utt 4970_29095_000035_000000
+WER = 4.55 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+that evening ruth and her father sat late by the drawing room fire as they were quite apt to do at night
+============ ASR =============
+that evening ruth and her father sat laid by the drawing room fire as they were quite apt to do at night
+
+for utt 5105_28240_000031_000000
+WER = 4.55 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+i am not sure said he but what the tour of the mediterranean will prove to be the tour of the world
+============ ASR =============
+i am not sure said he but what the tour of the mediterranean would prove to be the tour of the world
+
+for utt 5683_32879_000042_000002
+WER = 4.55 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+i have very few to love me now and i thought you might love me as i have begun to love you
+============ ASR =============
+i have very few to love me now and i thought you might love me as i begun to love you
+
+for utt 8555_284447_000066_000000
+WER = 4.35 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+then they rolled the frame in position underneath the great knife and trot held in her hand the cord which would release it
+============ ASR =============
+then they rolled the frame in position underneath the great knife and trot held in their hand the cord which would release it
+
+for utt 1320_122617_000043_000001
+WER = 4.17 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+so uncas you had better take the lead while i will put on the skin again and trust to cunning for want of speed
+============ ASR =============
+so uncus you had better take the lead while i will put on the skin again and trust to cunning for want of speed
+
+for utt 4446_2275_000038_000006
+WER = 4.17 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+you want to tell me that you can only see me like this as old friends do or out in the world among people
+============ ASR =============
+you want to tell me that you can only see me like this as all friends do or out in the world among people
+
+for utt 5639_40744_000003_000001
+WER = 4.17 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+rodolfo was now impatient to get rid of leocadia and made up his mind to lay her in the street insensible as she was
+============ ASR =============
+rodopho was now impatient to get rid of leocadia and made up his mind to lay her in the street insensible as she was
+
+for utt 1580_141083_000016_000006
+WER = 3.85 %; # SUB = 0; # DEL = 1; # INS = 0
+============ GT ===============
+evidently the rascal had copied the paper in a great hurry had broken his pencil and had been compelled to put a fresh point to it
+============ ASR =============
+evidently the rascal had copied the paper in great hurry had broken his pencil and had been compelled to put a fresh point to it
+
+for utt 260_123440_000023_000001
+WER = 3.85 %; # SUB = 1; # DEL = 0; # INS = 0
+============ GT ===============
+and yet i wish i could show you our cat dinah i think you would take a fancy to cats if you could only see her
+============ ASR =============
+and yet i wish i could show you our cat dinah i think you would take a fancy to cats if you would only see her
+
+for utt 1089_134686_000002_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+after early nightfall the yellow lamps would light up here and there the squalid quarter of the brothels
+============ ASR =============
+after early nightfall the yellow lamps would light up here and there the squalid quarter of the brothels
+
+for utt 1089_134686_000007_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the stars began to crumble and a cloud of fine stardust fell through space
+============ ASR =============
+the stars began to crumble and a cloud of fine stardust fell through space
+
+for utt 1089_134686_000009_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the chaos in which his ardor extinguished itself was a cold indifferent knowledge of himself
+============ ASR =============
+the chaos in which his ardor extinguished itself was a cold indifferent knowledge of himself
+
+for utt 1089_134686_000009_000008
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what did it avail to pray when he knew that his soul lusted after its own destruction
+============ ASR =============
+what did it avail to pray when he knew that his soul lusted after its own destruction
+
+for utt 1089_134686_000015_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the bell rang the master marked the sums and cuts to be done for the next lesson and went out
+============ ASR =============
+the bell rang the master marked the sums and cuts to be done for the next lesson and went out
+
+for utt 1089_134686_000024_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+if a layman in giving baptism pour the water before saying the words is the child baptized
+============ ASR =============
+if a layman in giving baptism pour the water before saying the words is the child baptized
+
+for utt 1089_134686_000026_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a gentle kick from the tall boy in the bench behind urged stephen to ask a difficult question
+============ ASR =============
+a gentle kick from the tall boy in the bench behind urged stephen to ask a difficult question
+
+for utt 1089_134686_000030_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a little wave of quiet mirth broke forth over the class of boys from the rector is grim smile
+============ ASR =============
+a little wave of quiet mirth broke forth over the class of boys from the rector is grim smile
+
+for utt 1089_134686_000030_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+stephen is heart began slowly to fold and fade with fear like a withering flower
+============ ASR =============
+stephen is heart began slowly to fold and fade with fear like a withering flower
+
+for utt 1089_134686_000032_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he is said to have baptized as many as 10000 idolaters in one month
+============ ASR =============
+he is said to have baptized as many as 10000 idolaters in one month
+
+for utt 1089_134691_000004_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes his mother was hostile to the idea as he had read from her listless silence
+============ ASR =============
+yes his mother was hostile to the idea as he had read from her listless silence
+
+for utt 1089_134691_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the pride of that dim image brought back to his mind the dignity of the office he had refused
+============ ASR =============
+the pride of that dim image brought back to his mind the dignity of the office he had refused
+
+for utt 1089_134691_000013_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+no it was not their colors it was the poise and balance of the period itself
+============ ASR =============
+no it was not their colors it was the poise and balance of the period itself
+
+for utt 1089_134691_000025_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+perhaps they had taken refuge in number and noise from the secret dread in their souls
+============ ASR =============
+perhaps they had taken refuge in number and noise from the secret dread in their souls
+
+for utt 1089_134691_000027_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+their banter was not new to him and now it flattered his mild proud sovereignty
+============ ASR =============
+their banter was not new to him and now it flattered his mild proud sovereignty
+
+for utt 1089_134691_000039_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he started up nervously from the stone block for he could no longer quench the flame in his blood
+============ ASR =============
+he started up nervously from the stone block for he could no longer quench the flame in his blood
+
+for utt 1089_134691_000042_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+emerald and black and russet and olive it moved beneath the current swaying and turning
+============ ASR =============
+emerald and black and russet and olive it moved beneath the current swaying and turning
+
+for utt 1089_134691_000042_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the water of the rivulet was dark with endless drift and mirrored the high drifting clouds
+============ ASR =============
+the water of the rivulet was dark with endless drift and mirrored the high drifting clouds
+
+for utt 1089_134691_000045_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+her slate blue skirts were kilted boldly about her waist and dovetailed behind her
+============ ASR =============
+her slate blue skirts were kilted boldly about her waist and dovetailed behind her
+
+for utt 1089_134691_000047_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+heavenly god cried stephen is soul in an outburst of profane joy
+============ ASR =============
+heavenly god cried stephen is soul in an outburst of profane joy
+
+for utt 1089_134691_000054_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+evening had fallen when he woke and the sand and arid grasses of his bed glowed no longer
+============ ASR =============
+evening had fallen when he woke and the sand and arid grasses of his bed glowed no longer
+
+for utt 1188_133604_000024_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but in this vignette copied from turner you have the 2 principles brought out perfectly
+============ ASR =============
+but in this vignette copied from turner you have the 2 principles brought out perfectly
+
+for utt 1188_133604_000048_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+every plant in the grass is set formally grows perfectly and may be realized completely
+============ ASR =============
+every plant in the grass is set formally grows perfectly and may be realized completely
+
+for utt 121_127105_000007_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this i took for a sign that he had himself something to produce and that we should only have to wait
+============ ASR =============
+this i took for a sign that he had himself something to produce and that we should only have to wait
+
+for utt 121_127105_000012_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he seemed to say it was not so simple as that to be really at a loss how to qualify it
+============ ASR =============
+he seemed to say it was not so simple as that to be really at a loss how to qualify it
+
+for utt 121_127105_000014_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he took no notice of her he looked at me but as if instead of me he saw what he spoke of
+============ ASR =============
+he took no notice of her he looked at me but as if instead of me he saw what he spoke of
+
+for utt 121_127105_000016_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he turned round to the fire gave a kick to a log watched it an instant
+============ ASR =============
+he turned round to the fire gave a kick to a log watched it an instant
+
+for utt 121_127105_000018_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i took that here he tapped his heart i have never lost it
+============ ASR =============
+i took that here he tapped his heart i have never lost it
+
+for utt 121_127105_000020_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but if he put the inference by without a smile it was also without irritation
+============ ASR =============
+but if he put the inference by without a smile it was also without irritation
+
+for utt 121_127105_000020_000009
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+0 yes do not grin i liked her extremely and am glad to this day to think she liked me too
+============ ASR =============
+0 yes do not grin i liked her extremely and am glad to this day to think she liked me too
+
+for utt 121_127105_000044_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the awkward thing was that they had practically no other relations and that his own affairs took up all his time
+============ ASR =============
+the awkward thing was that they had practically no other relations and that his own affairs took up all his time
+
+for utt 1284_1180_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+at the foot of the mountain that separated the country of the munchkins from the country of the gillikins the path divided
+============ ASR =============
+at the foot of the mountain that separated the country of the munchkins from the country of the gillikins the path divided
+
+for utt 1284_1180_000023_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i do not know how but you must keep the matter in mind and perhaps the chance will come to you she replied
+============ ASR =============
+i do not know how but you must keep the matter in mind and perhaps the chance will come to you she replied
+
+for utt 1284_1180_000027_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+we are traveling replied ojo and we stopped at your house just to rest and refresh ourselves
+============ ASR =============
+we are traveling replied ojo and we stopped at your house just to rest and refresh ourselves
+
+for utt 1284_1180_000045_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what is that ojo asked for this seemed even more strange and unusual than a glass cat
+============ ASR =============
+what is that ojo asked for this seemed even more strange and unusual than a glass cat
+
+for utt 1284_1180_000053_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i will show you what a good job i did and she went to a tall cupboard and threw open the doors
+============ ASR =============
+i will show you what a good job i did and she went to a tall cupboard and threw open the doors
+
+for utt 1284_1181_000028_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+very carefully he placed the powder of life in the gold bottle and then locked it up in a drawer of his cabinet
+============ ASR =============
+very carefully he placed the powder of life in the gold bottle and then locked it up in a drawer of his cabinet
+
+for utt 1320_122612_000002_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+if you find a man there he shall die a flea is death merry wives of windsor
+============ ASR =============
+if you find a man there he shall die a flea is death merry wives of windsor
+
+for utt 1320_122612_000020_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a circle of a few 100 feet in circumference was drawn and each of the party took a segment for his portion
+============ ASR =============
+a circle of a few 100 feet in circumference was drawn and each of the party took a segment for his portion
+
+for utt 1320_122612_000021_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+such cunning is not without its deviltry exclaimed hawkeye when he met the disappointed looks of his assistants
+============ ASR =============
+such cunning is not without its deviltry exclaimed hawkeye when he met the disappointed looks of his assistants
+
+for utt 1320_122612_000029_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the whole party now proceeded following the course of the rill keeping anxious eyes on the regular impressions
+============ ASR =============
+the whole party now proceeded following the course of the rill keeping anxious eyes on the regular impressions
+
+for utt 1320_122612_000033_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+softly softly we know our path but it is good to examine the formation of things
+============ ASR =============
+softly softly we know our path but it is good to examine the formation of things
+
+for utt 1320_122612_000037_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+see the heel has hardly touched the ground and there the dark hair has made a little jump from root to root
+============ ASR =============
+see the heel has hardly touched the ground and there the dark hair has made a little jump from root to root
+
+for utt 1320_122612_000037_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+no no my knowledge for it neither of them was nigh fainting hereaway
+============ ASR =============
+no no my knowledge for it neither of them was nigh fainting hereaway
+
+for utt 1320_122612_000051_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+do you keep him under your rifle while i creep in behind through the bush and take him alive
+============ ASR =============
+do you keep him under your rifle while i creep in behind through the bush and take him alive
+
+for utt 1320_122612_000056_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+having reached within a few yards of the latter he arose to his feet silently and slowly
+============ ASR =============
+having reached within a few yards of the latter he arose to his feet silently and slowly
+
+for utt 1580_141083_000006_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+my friend is temper had not improved since he had been deprived of the congenial surroundings of baker street
+============ ASR =============
+my friend is temper had not improved since he had been deprived of the congenial surroundings of baker street
+
+for utt 1580_141083_000006_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+without his scrapbooks his chemicals and his homely untidiness he was an uncomfortable man
+============ ASR =============
+without his scrapbooks his chemicals and his homely untidiness he was an uncomfortable man
+
+for utt 1580_141083_000009_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+for an instant i imagined that i had left my own there but on feeling in my pocket i found that it was all right
+============ ASR =============
+for an instant i imagined that i had left my own there but on feeling in my pocket i found that it was all right
+
+for utt 1580_141083_000012_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the 1st page on the floor the 2nd in the window the 3rd where you left it said he
+============ ASR =============
+the 1st page on the floor the 2nd in the window the 3rd where you left it said he
+
+for utt 1580_141083_000015_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+for an instant i imagined that banister had taken the unpardonable liberty of examining my papers
+============ ASR =============
+for an instant i imagined that banister had taken the unpardonable liberty of examining my papers
+
+for utt 1580_141083_000015_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the alternative was that someone passing had observed the key in the door had known that i was out and had entered to look at the papers
+============ ASR =============
+the alternative was that someone passing had observed the key in the door had known that i was out and had entered to look at the papers
+
+for utt 1580_141083_000017_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+excellent said holmes who was recovering his good humor as his attention became more engrossed by the case
+============ ASR =============
+excellent said holmes who was recovering his good humor as his attention became more engrossed by the case
+
+for utt 1580_141083_000018_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+not only this but on the table i found a small ball of black dough or clay with specks of something which looks like sawdust in it
+============ ASR =============
+not only this but on the table i found a small ball of black dough or clay with specks of something which looks like sawdust in it
+
+for utt 1580_141083_000047_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he carried them over to the window table because from there he could see if you came across the courtyard and so could effect an escape
+============ ASR =============
+he carried them over to the window table because from there he could see if you came across the courtyard and so could effect an escape
+
+for utt 1580_141083_000056_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i was hoping that if the paper on which he wrote was thin some trace of it might come through upon this polished surface
+============ ASR =============
+i was hoping that if the paper on which he wrote was thin some trace of it might come through upon this polished surface
+
+for utt 1580_141083_000061_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+as a matter of fact the drawn curtain disclosed nothing but 3 or 4 suits of clothes hanging from a line of pegs
+============ ASR =============
+as a matter of fact the drawn curtain disclosed nothing but 3 or 4 suits of clothes hanging from a line of pegs
+
+for utt 1580_141083_000063_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it was a small pyramid of black putty like stuff exactly like the one upon the table of the study
+============ ASR =============
+it was a small pyramid of black putty like stuff exactly like the one upon the table of the study
+
+for utt 1580_141083_000066_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what could he do he caught up everything which would betray him and he rushed into your bedroom to conceal himself
+============ ASR =============
+what could he do he caught up everything which would betray him and he rushed into your bedroom to conceal himself
+
+for utt 1580_141084_000009_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a tall flaxen haired slim young fellow opened it and made us welcome when he understood our errand
+============ ASR =============
+a tall flaxen haired slim young fellow opened it and made us welcome when he understood our errand
+
+for utt 1580_141084_000009_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the outer door would not open to our knock and nothing more substantial than a torrent of bad language came from behind it
+============ ASR =============
+the outer door would not open to our knock and nothing more substantial than a torrent of bad language came from behind it
+
+for utt 1580_141084_000029_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+all were agreed that one could be ordered but that it was not a usual size of pencil and that it was seldom kept in stock
+============ ASR =============
+all were agreed that one could be ordered but that it was not a usual size of pencil and that it was seldom kept in stock
+
+for utt 1580_141084_000029_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+my friend did not appear to be depressed by his failure but shrugged his shoulders in half humorous resignation
+============ ASR =============
+my friend did not appear to be depressed by his failure but shrugged his shoulders in half humorous resignation
+
+for utt 1580_141084_000031_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+holmes made no further allusion to the matter that day though he sat lost in thought for a long time after our belated dinner
+============ ASR =============
+holmes made no further allusion to the matter that day though he sat lost in thought for a long time after our belated dinner
+
+for utt 1580_141084_000044_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the unfortunate tutor was certainly in a state of pitiable agitation when we found him in his chambers
+============ ASR =============
+the unfortunate tutor was certainly in a state of pitiable agitation when we found him in his chambers
+
+for utt 1580_141084_000071_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the unfortunate young man staggered back and cast a look full of horror and reproach at banister
+============ ASR =============
+the unfortunate young man staggered back and cast a look full of horror and reproach at banister
+
+for utt 1580_141084_000075_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+come come said holmes kindly it is human to err and at least no one can accuse you of being a callous criminal
+============ ASR =============
+come come said holmes kindly it is human to err and at least no one can accuse you of being a callous criminal
+
+for utt 1580_141084_000077_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i was measuring how tall a man would need to be in order to see as he passed what papers were on the central table
+============ ASR =============
+i was measuring how tall a man would need to be in order to see as he passed what papers were on the central table
+
+for utt 1580_141084_000077_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i am 6 feet high and i could do it with an effort no one less than that would have a chance
+============ ASR =============
+i am 6 feet high and i could do it with an effort no one less than that would have a chance
+
+for utt 1580_141084_000078_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+of the center table i could make nothing until in your description of gilchrist you mentioned that he was a long distance jumper
+============ ASR =============
+of the center table i could make nothing until in your description of gilchrist you mentioned that he was a long distance jumper
+
+for utt 1580_141084_000079_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+as he passed your window he saw by means of his great height these proofs upon your table and conjectured what they were
+============ ASR =============
+as he passed your window he saw by means of his great height these proofs upon your table and conjectured what they were
+
+for utt 1580_141084_000079_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it was not a dangerous exploit for he could always pretend that he had simply looked in to ask a question
+============ ASR =============
+it was not a dangerous exploit for he could always pretend that he had simply looked in to ask a question
+
+for utt 1580_141084_000082_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you observe that the scratch on that table is slight at one side but deepens in the direction of the bedroom door
+============ ASR =============
+you observe that the scratch on that table is slight at one side but deepens in the direction of the bedroom door
+
+for utt 1995_1826_000022_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+miss taylor did not know much about cotton but at least one more remark seemed called for
+============ ASR =============
+miss taylor did not know much about cotton but at least one more remark seemed called for
+
+for utt 1995_1826_000056_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she started thinking of cotton but at once she pulled herself back to the other aspect
+============ ASR =============
+she started thinking of cotton but at once she pulled herself back to the other aspect
+
+for utt 1995_1836_000003_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+at last the cotton combine was to all appearances an assured fact and he was slated for the senate
+============ ASR =============
+at last the cotton combine was to all appearances an assured fact and he was slated for the senate
+
+for utt 1995_1837_000010_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+to her all things meant something nothing was aimless nothing merely happened
+============ ASR =============
+to her all things meant something nothing was aimless nothing merely happened
+
+for utt 1995_1837_000019_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the cotton crop was short and poor because of the great rain but the sun had saved the best and the price had soared
+============ ASR =============
+the cotton crop was short and poor because of the great rain but the sun had saved the best and the price had soared
+
+for utt 1995_1837_000026_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he came down to her slowly with fixed hungry eyes threading his way amid the fleece
+============ ASR =============
+he came down to her slowly with fixed hungry eyes threading his way amid the fleece
+
+for utt 2300_131720_000004_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+why if we erect a station at the falls it is a great economy to get it up to the city
+============ ASR =============
+why if we erect a station at the falls it is a great economy to get it up to the city
+
+for utt 2300_131720_000004_000012
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+burbank and his tribe represent in the vegetable world edison in the mechanical
+============ ASR =============
+burbank and his tribe represent in the vegetable world edison in the mechanical
+
+for utt 2300_131720_000006_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+every department of mechanics was stimulated and benefited to an extraordinary degree
+============ ASR =============
+every department of mechanics was stimulated and benefited to an extraordinary degree
+
+for utt 2300_131720_000008_000009
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i then had a standard made to hold another oil cup so as to see and regulate the drop feed
+============ ASR =============
+i then had a standard made to hold another oil cup so as to see and regulate the drop feed
+
+for utt 2300_131720_000016_000012
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they found an engine somewhat loose in the bearings and there followed remarks which would not look well in print
+============ ASR =============
+they found an engine somewhat loose in the bearings and there followed remarks which would not look well in print
+
+for utt 2300_131720_000020_000008
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+hence the edison electrolytic meter is no longer used despite its excellent qualities
+============ ASR =============
+hence the edison electrolytic meter is no longer used despite its excellent qualities
+
+for utt 2300_131720_000023_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the meter continued in general service during 1899 and probably up to the close of the century
+============ ASR =============
+the meter continued in general service during 1899 and probably up to the close of the century
+
+for utt 2300_131720_000025_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the heat from this lamp would prevent the liquid from freezing so that the meter could go on doing its duty
+============ ASR =============
+the heat from this lamp would prevent the liquid from freezing so that the meter could go on doing its duty
+
+for utt 2300_131720_000026_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+after the station had been running several months and was technically a success we began to look after the financial part
+============ ASR =============
+after the station had been running several months and was technically a success we began to look after the financial part
+
+for utt 2300_131720_000026_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they said they were sorry that is wall street sorry and refused to pay it
+============ ASR =============
+they said they were sorry that is wall street sorry and refused to pay it
+
+for utt 2300_131720_000040_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+among the exhibits of that exposition was the edison system of incandescent lighting
+============ ASR =============
+among the exhibits of that exposition was the edison system of incandescent lighting
+
+for utt 2300_131720_000042_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the machinery was taken up in pieces on the backs of mules from the foot of the mountain
+============ ASR =============
+the machinery was taken up in pieces on the backs of mules from the foot of the mountain
+
+for utt 237_126133_000002_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it got to be noticed finally and one and all redoubled their exertions to make everything twice as pleasant as ever
+============ ASR =============
+it got to be noticed finally and one and all redoubled their exertions to make everything twice as pleasant as ever
+
+for utt 237_126133_000015_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+somehow of all the days when the home feeling was the strongest this day it seemed as if she could bear it no longer
+============ ASR =============
+somehow of all the days when the home feeling was the strongest this day it seemed as if she could bear it no longer
+
+for utt 237_126133_000029_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+boys whispered their mother warningly she can not answer you just look at her face
+============ ASR =============
+boys whispered their mother warningly she can not answer you just look at her face
+
+for utt 237_126133_000043_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+so you must cried jasper enchanted at his success in amusing and i will go with you
+============ ASR =============
+so you must cried jasper enchanted at his success in amusing and i will go with you
+
+for utt 237_134493_000002_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+could he rise from beneath it he would not know the country under which he has been asleep
+============ ASR =============
+could he rise from beneath it he would not know the country under which he has been asleep
+
+for utt 237_134493_000002_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the shaggy coat of the prairie which they lifted to make him a bed has vanished forever
+============ ASR =============
+the shaggy coat of the prairie which they lifted to make him a bed has vanished forever
+
+for utt 237_134493_000004_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the air and the earth are curiously mated and intermingled as if the one were the breath of the other
+============ ASR =============
+the air and the earth are curiously mated and intermingled as if the one were the breath of the other
+
+for utt 237_134493_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+when he had been mowing the better part of an hour he heard the rattle of a light cart on the road behind him
+============ ASR =============
+when he had been mowing the better part of an hour he heard the rattle of a light cart on the road behind him
+
+for utt 237_134493_000007_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+supposing that it was his sister coming back from one of her farms he kept on with his work
+============ ASR =============
+supposing that it was his sister coming back from one of her farms he kept on with his work
+
+for utt 237_134493_000017_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+0 there is a good boy she turned her head to him with a quick bright smile
+============ ASR =============
+0 there is a good boy she turned her head to him with a quick bright smile
+
+for utt 237_134493_000021_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+there were so many sheds and outbuildings grouped about it that the place looked not unlike a tiny village
+============ ASR =============
+there were so many sheds and outbuildings grouped about it that the place looked not unlike a tiny village
+
+for utt 237_134493_000021_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a stranger approaching it could not help noticing the beauty and fruitfulness of the outlying fields
+============ ASR =============
+a stranger approaching it could not help noticing the beauty and fruitfulness of the outlying fields
+
+for utt 237_134493_000022_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+one room is papered carpeted over furnished the next is almost bare
+============ ASR =============
+one room is papered carpeted over furnished the next is almost bare
+
+for utt 237_134500_000001_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+frank read english slowly and the more he read about this divorce case the angrier he grew
+============ ASR =============
+frank read english slowly and the more he read about this divorce case the angrier he grew
+
+for utt 237_134500_000016_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i like trees because they seem more resigned to the way they have to live than other things do
+============ ASR =============
+i like trees because they seem more resigned to the way they have to live than other things do
+
+for utt 237_134500_000036_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and anyhow there is nothing to understand she struck the ground with her little foot fiercely
+============ ASR =============
+and anyhow there is nothing to understand she struck the ground with her little foot fiercely
+
+for utt 237_134500_000036_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it will go away and things will be just as they used to i wish you were a catholic
+============ ASR =============
+it will go away and things will be just as they used to i wish you were a catholic
+
+for utt 260_123286_000005_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he examines the horizon all round with his glass and folds his arms with the air of an injured man
+============ ASR =============
+he examines the horizon all round with his glass and folds his arms with the air of an injured man
+
+for utt 260_123286_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you seem anxious my uncle i said seeing him continually with his glass to his eye
+============ ASR =============
+you seem anxious my uncle i said seeing him continually with his glass to his eye
+
+for utt 260_123286_000013_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i then remembered that the professor before starting had estimated the length of this underground sea at 30 leagues
+============ ASR =============
+i then remembered that the professor before starting had estimated the length of this underground sea at 30 leagues
+
+for utt 260_123286_000020_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i take this as my answer and i leave the professor to bite his lips with impatience
+============ ASR =============
+i take this as my answer and i leave the professor to bite his lips with impatience
+
+for utt 260_123286_000021_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i was possessed with an apprehension lest the electric light should grow dim or fail altogether
+============ ASR =============
+i was possessed with an apprehension lest the electric light should grow dim or fail altogether
+
+for utt 260_123286_000033_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yet the deep marks of conical teeth upon the iron pick are certainly those of the crocodile
+============ ASR =============
+yet the deep marks of conical teeth upon the iron pick are certainly those of the crocodile
+
+for utt 260_123286_000034_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what a very bad notion that was of his i thought to myself to take soundings just here
+============ ASR =============
+what a very bad notion that was of his i thought to myself to take soundings just here
+
+for utt 260_123286_000038_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the raft was heaved up on a watery mountain and pitched down again at a distance of 20 fathoms
+============ ASR =============
+the raft was heaved up on a watery mountain and pitched down again at a distance of 20 fathoms
+
+for utt 260_123286_000045_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+we stood amazed thunderstruck at the presence of such a herd of marine monsters
+============ ASR =============
+we stood amazed thunderstruck at the presence of such a herd of marine monsters
+
+for utt 260_123286_000047_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the reptiles rose they wheeled around our little raft with a rapidity greater than that of express trains
+============ ASR =============
+the reptiles rose they wheeled around our little raft with a rapidity greater than that of express trains
+
+for utt 260_123286_000057_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+2 monsters only were creating all this commotion and before my eyes are 2 reptiles of the primitive world
+============ ASR =============
+2 monsters only were creating all this commotion and before my eyes are 2 reptiles of the primitive world
+
+for utt 260_123288_000004_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the atmosphere is charged with vapors pervaded with the electricity generated by the evaporation of saline waters
+============ ASR =============
+the atmosphere is charged with vapors pervaded with the electricity generated by the evaporation of saline waters
+
+for utt 260_123288_000006_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+in the distance the clouds resemble great bales of cotton piled up in picturesque disorder
+============ ASR =============
+in the distance the clouds resemble great bales of cotton piled up in picturesque disorder
+
+for utt 260_123288_000023_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+my eyes fail under the dazzling light my ears are stunned with the incessant crash of thunder
+============ ASR =============
+my eyes fail under the dazzling light my ears are stunned with the incessant crash of thunder
+
+for utt 260_123288_000023_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i must be bound to the mast which bows like a reed before the mighty strength of the storm
+============ ASR =============
+i must be bound to the mast which bows like a reed before the mighty strength of the storm
+
+for utt 260_123288_000040_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a suffocating smell of nitrogen fills the air it enters the throat it fills the lungs
+============ ASR =============
+a suffocating smell of nitrogen fills the air it enters the throat it fills the lungs
+
+for utt 260_123288_000045_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+we have been carried under england under the channel under france perhaps under the whole of europe
+============ ASR =============
+we have been carried under england under the channel under france perhaps under the whole of europe
+
+for utt 260_123440_000010_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and yesterday things went on just as usual i wonder if i have been changed in the night
+============ ASR =============
+and yesterday things went on just as usual i wonder if i have been changed in the night
+
+for utt 2830_3979_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the reformer had lectured on this epistle of saint paul is in 1519 and again in 1523
+============ ASR =============
+the reformer had lectured on this epistle of saint paul is in 1519 and again in 1523
+
+for utt 2830_3979_000023_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+glory to god in the highest and on earth peace good will to men
+============ ASR =============
+glory to god in the highest and on earth peace good will to men
+
+for utt 2830_3980_000017_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+do you suppose that god for the sake of a few lutheran heretics would disown his entire church
+============ ASR =============
+do you suppose that god for the sake of a few lutheran heretics would disown his entire church
+
+for utt 2830_3980_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+against these boasting false apostles paul boldly defends his apostolic authority and ministry
+============ ASR =============
+against these boasting false apostles paul boldly defends his apostolic authority and ministry
+
+for utt 2830_3980_000018_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he reminds them of the time when he opposed peter to his face and reproved the chief of the apostles
+============ ASR =============
+he reminds them of the time when he opposed peter to his face and reproved the chief of the apostles
+
+for utt 2830_3980_000021_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+every minister should make much of his calling and impress upon others the fact that he has been delegated by god to preach the gospel
+============ ASR =============
+every minister should make much of his calling and impress upon others the fact that he has been delegated by god to preach the gospel
+
+for utt 2830_3980_000022_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+paul exalts his ministry out of the desire to make known the name the grace and the mercy of god
+============ ASR =============
+paul exalts his ministry out of the desire to make known the name the grace and the mercy of god
+
+for utt 2961_961_000008_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+socrates excellent timaeus i like your manner of approaching the subject proceed
+============ ASR =============
+socrates excellent timaeus i like your manner of approaching the subject proceed
+
+for utt 2961_961_000011_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+are there many worlds or one only that is the 4th question one only
+============ ASR =============
+are there many worlds or one only that is the 4th question one only
+
+for utt 2961_961_000020_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and god created them according to the patterns or species of them which existed in the divine original
+============ ASR =============
+and god created them according to the patterns or species of them which existed in the divine original
+
+for utt 2961_961_000023_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and when external impressions enter in they are really conquered though they seem to conquer
+============ ASR =============
+and when external impressions enter in they are really conquered though they seem to conquer
+
+for utt 2961_961_000024_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this however is an after stage at present we are only concerned with the creation of the body and soul
+============ ASR =============
+this however is an after stage at present we are only concerned with the creation of the body and soul
+
+for utt 3570_5694_000007_000009
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this invidious traditional distinction has not lost its force even among the more advanced peoples of today
+============ ASR =============
+this invidious traditional distinction has not lost its force even among the more advanced peoples of today
+
+for utt 3570_5694_000010_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he is no longer simply the successful aggressive male the man of strength resource and intrepidity
+============ ASR =============
+he is no longer simply the successful aggressive male the man of strength resource and intrepidity
+
+for utt 3570_5694_000011_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+costly entertainments such as the potlatch or the ball are peculiarly adapted to serve this end
+============ ASR =============
+costly entertainments such as the potlatch or the ball are peculiarly adapted to serve this end
+
+for utt 3570_5694_000014_000019
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+in a heightened degree therefore the livery comes to be a badge of servitude or rather servility
+============ ASR =============
+in a heightened degree therefore the livery comes to be a badge of servitude or rather servility
+
+for utt 3570_5695_000001_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but the middle class wife still carries on the business of vicarious leisure for the good name of the household and its master
+============ ASR =============
+but the middle class wife still carries on the business of vicarious leisure for the good name of the household and its master
+
+for utt 3570_5695_000002_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the leisure rendered by the wife in such cases is of course not a simple manifestation of idleness or indolence
+============ ASR =============
+the leisure rendered by the wife in such cases is of course not a simple manifestation of idleness or indolence
+
+for utt 3570_5695_000004_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the observance of these standards in some degree of approximation becomes incumbent upon all classes lower in the scale
+============ ASR =============
+the observance of these standards in some degree of approximation becomes incumbent upon all classes lower in the scale
+
+for utt 3570_5695_000004_000010
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+no class of society not even the most abjectly poor forgoes all customary conspicuous consumption
+============ ASR =============
+no class of society not even the most abjectly poor forgoes all customary conspicuous consumption
+
+for utt 3570_5695_000004_000011
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the last items of this category of consumption are not given up except under stress of the direst necessity
+============ ASR =============
+the last items of this category of consumption are not given up except under stress of the direst necessity
+
+for utt 3570_5695_000005_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+both are methods of demonstrating the possession of wealth and the 2 are conventionally accepted as equivalents
+============ ASR =============
+both are methods of demonstrating the possession of wealth and the 2 are conventionally accepted as equivalents
+
+for utt 3570_5695_000005_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+on grounds of expediency the preference may be given to the one or the other at different stages of the economic development
+============ ASR =============
+on grounds of expediency the preference may be given to the one or the other at different stages of the economic development
+
+for utt 3570_5695_000008_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the result is that in order to keep up a decent appearance the former habitually live hand to mouth to a greater extent than the latter
+============ ASR =============
+the result is that in order to keep up a decent appearance the former habitually live hand to mouth to a greater extent than the latter
+
+for utt 3570_5695_000008_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but the provocation to this line of evidence as well as its transient effectiveness is more decided in the city
+============ ASR =============
+but the provocation to this line of evidence as well as its transient effectiveness is more decided in the city
+
+for utt 3570_5695_000009_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+among the latter everybody is affairs especially everybody is pecuniary status are known to everybody else
+============ ASR =============
+among the latter everybody is affairs especially everybody is pecuniary status are known to everybody else
+
+for utt 3570_5695_000010_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+at the same time the wages in the trade are high enough to make movement from place to place relatively easy
+============ ASR =============
+at the same time the wages in the trade are high enough to make movement from place to place relatively easy
+
+for utt 3570_5696_000004_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the instinct of workmanship is present in all men and asserts itself even under very adverse circumstances
+============ ASR =============
+the instinct of workmanship is present in all men and asserts itself even under very adverse circumstances
+
+for utt 3570_5696_000007_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a reconciliation between the 2 conflicting requirements is effected by a resort to make believe
+============ ASR =============
+a reconciliation between the 2 conflicting requirements is effected by a resort to make believe
+
+for utt 3575_170457_000015_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+whoever therefore is ambitious of distinction in this way ought to be prepared for disappointment
+============ ASR =============
+whoever therefore is ambitious of distinction in this way ought to be prepared for disappointment
+
+for utt 3575_170457_000016_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but it is not with a view to distinction that you should cultivate this talent if you consult your own happiness
+============ ASR =============
+but it is not with a view to distinction that you should cultivate this talent if you consult your own happiness
+
+for utt 3575_170457_000024_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+my father is a clergyman of limited though competent income and i am the eldest of his children
+============ ASR =============
+my father is a clergyman of limited though competent income and i am the eldest of his children
+
+for utt 3575_170457_000024_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he expended quite as much in my education as he could afford in justice to the rest
+============ ASR =============
+he expended quite as much in my education as he could afford in justice to the rest
+
+for utt 3575_170457_000024_000016
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+that letter is consecrated no one shall ever see it but papa and my brother and sisters
+============ ASR =============
+that letter is consecrated no one shall ever see it but papa and my brother and sisters
+
+for utt 3575_170457_000031_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+let me now request that if you ever should come to these lakes while i am living here you will let me see you
+============ ASR =============
+let me now request that if you ever should come to these lakes while i am living here you will let me see you
+
+for utt 3575_170457_000044_000011
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i am not good enough for you and you must be kept from the contamination of too intimate society
+============ ASR =============
+i am not good enough for you and you must be kept from the contamination of too intimate society
+
+for utt 3575_170457_000046_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he refused at 1st to listen to the careful advice it was repugnant to his liberal nature
+============ ASR =============
+he refused at 1st to listen to the careful advice it was repugnant to his liberal nature
+
+for utt 3575_170457_000046_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but miss branwell persevered urged economical motives pressed on his love for his daughters
+============ ASR =============
+but miss branwell persevered urged economical motives pressed on his love for his daughters
+
+for utt 3729_6852_000068_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+therefore it is not a paradox to say that the french would be wiser if they were less witty
+============ ASR =============
+therefore it is not a paradox to say that the french would be wiser if they were less witty
+
+for utt 4077_13751_000019_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but tools were not wanting as indeed they never have been for murder and its kindred outrages
+============ ASR =============
+but tools were not wanting as indeed they never have been for murder and its kindred outrages
+
+for utt 4077_13754_000003_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was unjustly charged with favoring secession but the charge was soon disproved
+============ ASR =============
+he was unjustly charged with favoring secession but the charge was soon disproved
+
+for utt 4077_13754_000010_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but mormonism died not every added pang of grief served but to unite the people
+============ ASR =============
+but mormonism died not every added pang of grief served but to unite the people
+
+for utt 4077_13754_000017_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this statement assumes as granted a distinction between bigamy and the mormon institution of plural marriage
+============ ASR =============
+this statement assumes as granted a distinction between bigamy and the mormon institution of plural marriage
+
+for utt 4077_13754_000021_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and the world is learning to its manifest surprise that plural marriage and mormonism are not synonymous terms
+============ ASR =============
+and the world is learning to its manifest surprise that plural marriage and mormonism are not synonymous terms
+
+for utt 4446_2271_000001_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he had preconceived ideas about everything and his idea about americans was that they should be engineers or mechanics
+============ ASR =============
+he had preconceived ideas about everything and his idea about americans was that they should be engineers or mechanics
+
+for utt 4446_2271_000015_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+irene burgoyne one of her family told me in confidence that there was a romance somewhere back in the beginning
+============ ASR =============
+irene burgoyne one of her family told me in confidence that there was a romance somewhere back in the beginning
+
+for utt 4446_2273_000001_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+on sunday afternoon alexander remembered miss burgoyne is invitation and called at her apartment
+============ ASR =============
+on sunday afternoon alexander remembered miss burgoyne is invitation and called at her apartment
+
+for utt 4446_2273_000001_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+hilda lived alone attended by a very pretty and competent french servant who answered the door and brought in the tea
+============ ASR =============
+hilda lived alone attended by a very pretty and competent french servant who answered the door and brought in the tea
+
+for utt 4446_2273_000003_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+for the rest of the week he was nervous and unsettled and kept rushing his work as if he were preparing for immediate departure
+============ ASR =============
+for the rest of the week he was nervous and unsettled and kept rushing his work as if he were preparing for immediate departure
+
+for utt 4446_2273_000035_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they were both remembering what the woman had said when she took the money god give you a happy love
+============ ASR =============
+they were both remembering what the woman had said when she took the money god give you a happy love
+
+for utt 4446_2273_000045_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+hilda started up from the stool and moved restlessly toward the window it is really too warm in this room to sing
+============ ASR =============
+hilda started up from the stool and moved restlessly toward the window it is really too warm in this room to sing
+
+for utt 4446_2273_000048_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he stood a little behind her and tried to steady himself as he said it is soft and misty
+============ ASR =============
+he stood a little behind her and tried to steady himself as he said it is soft and misty
+
+for utt 4446_2275_000002_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a coal fire was crackling in the grate and the lamps were lit for it was already beginning to grow dark outside
+============ ASR =============
+a coal fire was crackling in the grate and the lamps were lit for it was already beginning to grow dark outside
+
+for utt 4446_2275_000016_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he rose and pushed the chair behind him and began to walk miserably about the room seeming to find it too small for him
+============ ASR =============
+he rose and pushed the chair behind him and began to walk miserably about the room seeming to find it too small for him
+
+for utt 4446_2275_000030_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes i was happy was not i she pressed his hand gently in gratitude were not you happy then at all
+============ ASR =============
+yes i was happy was not i she pressed his hand gently in gratitude were not you happy then at all
+
+for utt 4446_2275_000033_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes yes she hurried pulling her hand gently away from him presently it stole back to his coat sleeve
+============ ASR =============
+yes yes she hurried pulling her hand gently away from him presently it stole back to his coat sleeve
+
+for utt 4446_2275_000040_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what i mean is that i want you to promise never to see me again no matter how often i come no matter how hard i beg
+============ ASR =============
+what i mean is that i want you to promise never to see me again no matter how often i come no matter how hard i beg
+
+for utt 4446_2275_000046_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+if i would met you later if i had not loved you so well but that is all over long ago
+============ ASR =============
+if i would met you later if i had not loved you so well but that is all over long ago
+
+for utt 4446_2275_000047_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+bartley bent over and took her in his arms kissing her mouth and her wet tired eyes
+============ ASR =============
+bartley bent over and took her in his arms kissing her mouth and her wet tired eyes
+
+for utt 4507_16021_000022_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+now when has horror ever excluded study
+============ ASR =============
+now when has horror ever excluded study
+
+for utt 4507_16021_000025_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they are tongues which have belonged to nations or provinces but slang
+============ ASR =============
+they are tongues which have belonged to nations or provinces but slang
+
+for utt 4507_16021_000030_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+man is not a circle with a single center he is an ellipse with a double focus
+============ ASR =============
+man is not a circle with a single center he is an ellipse with a double focus
+
+for utt 4507_16021_000031_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+there it clothes itself in word masks in metaphor rags
+============ ASR =============
+there it clothes itself in word masks in metaphor rags
+
+for utt 4507_16021_000034_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it gnashes and whispers completing the gloom with mystery
+============ ASR =============
+it gnashes and whispers completing the gloom with mystery
+
+for utt 4507_16021_000035_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+who knows whether man is not a recaptured offender against divine justice
+============ ASR =============
+who knows whether man is not a recaptured offender against divine justice
+
+for utt 4507_16021_000036_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+there is hardly one day out of a 100 which is wholly joyous and sunny
+============ ASR =============
+there is hardly one day out of a 100 which is wholly joyous and sunny
+
+for utt 4507_16021_000036_000009
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+as for the rest of mankind stagnating night rests upon them
+============ ASR =============
+as for the rest of mankind stagnating night rests upon them
+
+for utt 4507_16021_000039_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+however he who says light does not necessarily say joy
+============ ASR =============
+however he who says light does not necessarily say joy
+
+for utt 4507_16021_000039_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+to burn without ceasing to fly therein lies the marvel of genius
+============ ASR =============
+to burn without ceasing to fly therein lies the marvel of genius
+
+for utt 4970_29093_000017_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+his pen therefore and whereas and not as aforesaid strayed off into other scribbling
+============ ASR =============
+his pen therefore and whereas and not as aforesaid strayed off into other scribbling
+
+for utt 4970_29093_000029_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the 2 were intimate at that time they had been classmates and saw a great deal of each other
+============ ASR =============
+the 2 were intimate at that time they had been classmates and saw a great deal of each other
+
+for utt 4970_29093_000044_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the night was spent in packing up and writing letters for philip would not take such an important step without informing his friends
+============ ASR =============
+the night was spent in packing up and writing letters for philip would not take such an important step without informing his friends
+
+for utt 4970_29093_000049_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he knew his uncle would be glad to hear that he had at last turned his thoughts to a practical matter
+============ ASR =============
+he knew his uncle would be glad to hear that he had at last turned his thoughts to a practical matter
+
+for utt 4970_29095_000003_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+whatever she thought she was not idly musing as one might see by the expression of her face
+============ ASR =============
+whatever she thought she was not idly musing as one might see by the expression of her face
+
+for utt 4970_29095_000009_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+if i must say it mother i want to go away and get out of this dead level
+============ ASR =============
+if i must say it mother i want to go away and get out of this dead level
+
+for utt 4970_29095_000015_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+ruth turned square round to her mother and with an impassive face and not the slightest change of tone said
+============ ASR =============
+ruth turned square round to her mother and with an impassive face and not the slightest change of tone said
+
+for utt 4970_29095_000049_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i want to be something to make myself something to do something
+============ ASR =============
+i want to be something to make myself something to do something
+
+for utt 4970_29095_000049_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what one useful thing could i do for a living for the support of mother and the children
+============ ASR =============
+what one useful thing could i do for a living for the support of mother and the children
+
+for utt 4970_29095_000051_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+somewhat that depends upon whether her children amount to anything retorted the sharp little disputant
+============ ASR =============
+somewhat that depends upon whether her children amount to anything retorted the sharp little disputant
+
+for utt 4970_29095_000054_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+ruth did not reply directly she complained that her mother did not understand her
+============ ASR =============
+ruth did not reply directly she complained that her mother did not understand her
+
+for utt 4970_29095_000054_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself
+============ ASR =============
+but that wise and placid woman understood the sweet rebel a great deal better than ruth understood herself
+
+for utt 4992_23283_000043_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+to relieve her from both he laid his hand with force upon his heart and said do you believe me
+============ ASR =============
+to relieve her from both he laid his hand with force upon his heart and said do you believe me
+
+for utt 4992_41797_000015_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+always irritable cold indifferent he had grown rapidly more so as years went on
+============ ASR =============
+always irritable cold indifferent he had grown rapidly more so as years went on
+
+for utt 4992_41797_000025_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she is older than i am but so tiny and sad and shy that she seems like a child
+============ ASR =============
+she is older than i am but so tiny and sad and shy that she seems like a child
+
+for utt 4992_41806_000009_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+do not know most everything she says sounds like the bible or shakespeare to me
+============ ASR =============
+do not know most everything she says sounds like the bible or shakespeare to me
+
+for utt 4992_41806_000025_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+approaching the dining table he carefully placed the article in the center and removed the cloth
+============ ASR =============
+approaching the dining table he carefully placed the article in the center and removed the cloth
+
+for utt 5105_28233_000014_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and through a storm of shot not one of which touched the prostrate officer the troop passed in safety
+============ ASR =============
+and through a storm of shot not one of which touched the prostrate officer the troop passed in safety
+
+for utt 5105_28241_000003_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+her sea going qualities were excellent and would have amply sufficed for a circumnavigation of the globe
+============ ASR =============
+her sea going qualities were excellent and would have amply sufficed for a circumnavigation of the globe
+
+for utt 5105_28241_000019_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but algiers like all the other coast towns had apparently been absorbed into the bowels of the earth
+============ ASR =============
+but algiers like all the other coast towns had apparently been absorbed into the bowels of the earth
+
+for utt 5105_28241_000021_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+is it not impossible he murmured aloud that any city should disappear so completely
+============ ASR =============
+is it not impossible he murmured aloud that any city should disappear so completely
+
+for utt 5105_28241_000024_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you must see lieutenant i should think that we are not so near the coast of algeria as you imagined
+============ ASR =============
+you must see lieutenant i should think that we are not so near the coast of algeria as you imagined
+
+for utt 5142_33396_000008_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this is my vow i will sail to norway and i will harry the coast and fill my boat with riches
+============ ASR =============
+this is my vow i will sail to norway and i will harry the coast and fill my boat with riches
+
+for utt 5142_33396_000010_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but others jumped to their feet with their mead horns in their hands 30 men one after another raised their horns and said
+============ ASR =============
+but others jumped to their feet with their mead horns in their hands 30 men one after another raised their horns and said
+
+for utt 5142_33396_000039_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they set up a crane over the fire and hung the pot upon it and we sat and watched it boil while we joked
+============ ASR =============
+they set up a crane over the fire and hung the pot upon it and we sat and watched it boil while we joked
+
+for utt 5142_36377_000008_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+a little cracked that in the popular phrase was my impression of the stranger who now made his appearance in the supper room
+============ ASR =============
+a little cracked that in the popular phrase was my impression of the stranger who now made his appearance in the supper room
+
+for utt 5142_36377_000014_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she changed color for a moment and looked at him with a pretty reluctant tenderness as she took her chair
+============ ASR =============
+she changed color for a moment and looked at him with a pretty reluctant tenderness as she took her chair
+
+for utt 5142_36586_000011_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+when an artery is tied the lateral channels increase not only in diameter but in the thickness and strength of their coats
+============ ASR =============
+when an artery is tied the lateral channels increase not only in diameter but in the thickness and strength of their coats
+
+for utt 5142_36586_000011_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+when one kidney ceases to act from disease the other increases in size and does double work
+============ ASR =============
+when one kidney ceases to act from disease the other increases in size and does double work
+
+for utt 5142_36600_000007_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the races differ also in constitution in acclimatization and in liability to certain diseases
+============ ASR =============
+the races differ also in constitution in acclimatization and in liability to certain diseases
+
+for utt 5639_40744_000026_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+if my wife brings me this i will thank heaven for the gift and make my parents happy in their old age
+============ ASR =============
+if my wife brings me this i will thank heaven for the gift and make my parents happy in their old age
+
+for utt 5639_40744_000027_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+rodolfo thanked her and supper being ready they went to join the rest of the party at table
+============ ASR =============
+rodolfo thanked her and supper being ready they went to join the rest of the party at table
+
+for utt 5683_32865_000016_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it is such a darling little thing and look now is not it magnificent
+============ ASR =============
+it is such a darling little thing and look now is not it magnificent
+
+for utt 5683_32865_000030_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+whereupon lake laughed quietly still looking on the ace of hearts with his sly eyes
+============ ASR =============
+whereupon lake laughed quietly still looking on the ace of hearts with his sly eyes
+
+for utt 5683_32865_000034_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it can not be for money or balls or play and he has no honest business anywhere
+============ ASR =============
+it can not be for money or balls or play and he has no honest business anywhere
+
+for utt 5683_32866_000016_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she was so unreserved it seemed and yet in this directness there was something almost contemptuous
+============ ASR =============
+she was so unreserved it seemed and yet in this directness there was something almost contemptuous
+
+for utt 5683_32866_000039_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+whatever you meditate he probably anticipates it you know best and you will find him prepared
+============ ASR =============
+whatever you meditate he probably anticipates it you know best and you will find him prepared
+
+for utt 5683_32866_000039_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you were always the same close dark and crooked and wise in your own conceit
+============ ASR =============
+you were always the same close dark and crooked and wise in your own conceit
+
+for utt 5683_32866_000047_000008
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the somber old trees like gigantic hearse plumes black and awful
+============ ASR =============
+the somber old trees like gigantic hearse plumes black and awful
+
+for utt 5683_32879_000014_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you have been more ill than i thought darling and you are still far from quite recovered
+============ ASR =============
+you have been more ill than i thought darling and you are still far from quite recovered
+
+for utt 5683_32879_000016_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i shall soon be as well as i am ever likely to be that is quite well answered rachel
+============ ASR =============
+i shall soon be as well as i am ever likely to be that is quite well answered rachel
+
+for utt 5683_32879_000029_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i meant to speak to him and end all between us and i would now write but there is no address to his letters
+============ ASR =============
+i meant to speak to him and end all between us and i would now write but there is no address to his letters
+
+for utt 5683_32879_000043_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and she threw her arms round her cousin is neck and brave rachel at last burst into tears
+============ ASR =============
+and she threw her arms round her cousin is neck and brave rachel at last burst into tears
+
+for utt 5683_32879_000046_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+thank you from my heart for your love you will never know perhaps how much it is to me
+============ ASR =============
+thank you from my heart for your love you will never know perhaps how much it is to me
+
+for utt 6829_68769_000005_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+so this boy was doubly foolish in ruining himself to get $60 to pay an unjust demand
+============ ASR =============
+so this boy was doubly foolish in ruining himself to get $60 to pay an unjust demand
+
+for utt 6829_68769_000006_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was soft hearted and impetuous said beth and being in love he did not stop to count the cost
+============ ASR =============
+he was soft hearted and impetuous said beth and being in love he did not stop to count the cost
+
+for utt 6829_68769_000012_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was a round faced respectable appearing fellow but his mood was distinctly unsociable
+============ ASR =============
+he was a round faced respectable appearing fellow but his mood was distinctly unsociable
+
+for utt 6829_68769_000030_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+then he deliberately locked kenneth and beth in with the forger and retreated along the passage
+============ ASR =============
+then he deliberately locked kenneth and beth in with the forger and retreated along the passage
+
+for utt 6829_68769_000036_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was of sturdy athletic build and dressed neatly in a suit that was of coarse material but well brushed and cared for
+============ ASR =============
+he was of sturdy athletic build and dressed neatly in a suit that was of coarse material but well brushed and cared for
+
+for utt 6829_68769_000051_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+then rogers would not do anything but lead her around and wait upon her and the place went to rack and ruin
+============ ASR =============
+then rogers would not do anything but lead her around and wait upon her and the place went to rack and ruin
+
+for utt 6829_68769_000053_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+lucy could have looked after her mother said young bates but old will was stubborn and would not let her
+============ ASR =============
+lucy could have looked after her mother said young bates but old will was stubborn and would not let her
+
+for utt 6829_68769_000063_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it will not be much but i am grateful to find a friend i am guilty you know and there is no one to blame but myself
+============ ASR =============
+it will not be much but i am grateful to find a friend i am guilty you know and there is no one to blame but myself
+
+for utt 6829_68769_000073_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i have been bothered already over your election campaign resumed the manager arranging his papers in a bored manner
+============ ASR =============
+i have been bothered already over your election campaign resumed the manager arranging his papers in a bored manner
+
+for utt 6829_68769_000073_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+you may as well understand sir that i stand for the democratic candidate and have no sympathy with your side
+============ ASR =============
+you may as well understand sir that i stand for the democratic candidate and have no sympathy with your side
+
+for utt 6829_68769_000074_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+that does not interest me especially sir answered kenneth smiling i am not electioneering just now
+============ ASR =============
+that does not interest me especially sir answered kenneth smiling i am not electioneering just now
+
+for utt 6829_68769_000086_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i will pay twice $60 for the delivery to me of the forged check and the withdrawal of the prosecution
+============ ASR =============
+i will pay twice $60 for the delivery to me of the forged check and the withdrawal of the prosecution
+
+for utt 6829_68769_000100_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and to think we can save all that misery and despair by the payment of a $150
+============ ASR =============
+and to think we can save all that misery and despair by the payment of a $150
+
+for utt 6829_68771_000010_000008
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the only thing necessary was to fix seth reynolds and this hopkins arranged personally
+============ ASR =============
+the only thing necessary was to fix seth reynolds and this hopkins arranged personally
+
+for utt 6829_68771_000012_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+every scheme known to politicians must be worked and none knew the intricate game better than hopkins
+============ ASR =============
+every scheme known to politicians must be worked and none knew the intricate game better than hopkins
+
+for utt 6829_68771_000012_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this was why he held several long conferences with his friend marshall the manager at the mill
+============ ASR =============
+this was why he held several long conferences with his friend marshall the manager at the mill
+
+for utt 6829_68771_000012_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and this was why kenneth and beth discovered him conversing with the young woman in the buggy
+============ ASR =============
+and this was why kenneth and beth discovered him conversing with the young woman in the buggy
+
+for utt 6829_68771_000015_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+patsy and beth supported their cousin loyally and assisted in the preparations
+============ ASR =============
+patsy and beth supported their cousin loyally and assisted in the preparations
+
+for utt 6829_68771_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the gardens and grounds were gaily decorated with chinese and japanese lanterns streamers and forbes banners
+============ ASR =============
+the gardens and grounds were gaily decorated with chinese and japanese lanterns streamers and forbes banners
+
+for utt 6829_68771_000035_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+for the 1st time the maid seemed a little confused and her gaze wandered from the face of her visitor
+============ ASR =============
+for the 1st time the maid seemed a little confused and her gaze wandered from the face of her visitor
+
+for utt 6829_68771_000039_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she sat down in a rocking chair and clasping her hands in her lap rocked slowly back and forth
+============ ASR =============
+she sat down in a rocking chair and clasping her hands in her lap rocked slowly back and forth
+
+for utt 6829_68771_000044_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+her manner was neither independent nor assertive but rather one of well bred composure and calm reliance
+============ ASR =============
+her manner was neither independent nor assertive but rather one of well bred composure and calm reliance
+
+for utt 6829_68771_000044_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+beth felt that she was intruding and knew that she ought to go yet some fascination held her to the spot
+============ ASR =============
+beth felt that she was intruding and knew that she ought to go yet some fascination held her to the spot
+
+for utt 6829_68771_000044_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+however her features and form might repress any evidence of nervousness these hands told a different story
+============ ASR =============
+however her features and form might repress any evidence of nervousness these hands told a different story
+
+for utt 6829_68771_000046_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+she rose quickly to her feet with an impetuous gesture that made her visitor catch her breath
+============ ASR =============
+she rose quickly to her feet with an impetuous gesture that made her visitor catch her breath
+
+for utt 6930_76324_000005_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i thought we were stumped again when i 1st saw that picture but it has been of some use after all
+============ ASR =============
+i thought we were stumped again when i 1st saw that picture but it has been of some use after all
+
+for utt 6930_76324_000026_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i just touched something soft on the instant joyce was at her side with the candle
+============ ASR =============
+i just touched something soft on the instant joyce was at her side with the candle
+
+for utt 6930_81414_000014_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it did not beckon or indeed move at all it was as still as the hand of death
+============ ASR =============
+it did not beckon or indeed move at all it was as still as the hand of death
+
+for utt 7021_79740_000011_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+then turning to jane she asked in a somewhat altered tone has she been a good girl jane
+============ ASR =============
+then turning to jane she asked in a somewhat altered tone has she been a good girl jane
+
+for utt 7021_79740_000020_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+there said she pointing to the playthings see all your playthings left out
+============ ASR =============
+there said she pointing to the playthings see all your playthings left out
+
+for utt 7021_79740_000020_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they would think that they might do so too and that would make you a great deal of trouble
+============ ASR =============
+they would think that they might do so too and that would make you a great deal of trouble
+
+for utt 7021_79740_000021_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+so the children went to work with great alacrity and put the playthings all away
+============ ASR =============
+so the children went to work with great alacrity and put the playthings all away
+
+for utt 7021_85628_000002_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+once upon a time there was a little boy called anders who had a new cap
+============ ASR =============
+once upon a time there was a little boy called anders who had a new cap
+
+for utt 7021_85628_000005_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the 1st person he met was a farm laborer walking alongside a load of peat and smacking at his horse
+============ ASR =============
+the 1st person he met was a farm laborer walking alongside a load of peat and smacking at his horse
+
+for utt 7021_85628_000025_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+well well give it to me said the princess and i will give you a kiss
+============ ASR =============
+well well give it to me said the princess and i will give you a kiss
+
+for utt 7021_85628_000034_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he sat as before and held on to his red cap which everybody was so anxious to get
+============ ASR =============
+he sat as before and held on to his red cap which everybody was so anxious to get
+
+for utt 7021_85628_000035_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he darted like an arrow through all the halls down all the stairs and across the yard
+============ ASR =============
+he darted like an arrow through all the halls down all the stairs and across the yard
+
+for utt 7127_75946_000002_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+as for the ballet itself every person knew the part he had to take in it and how to perform it
+============ ASR =============
+as for the ballet itself every person knew the part he had to take in it and how to perform it
+
+for utt 7127_75946_000016_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+well sire the colored lamps the fireworks the musicians and the cooks have swallowed up 4000000s in 8 days
+============ ASR =============
+well sire the colored lamps the fireworks the musicians and the cooks have swallowed up 4000000s in 8 days
+
+for utt 7127_75946_000040_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was dressed in a tunic of flowers which set off his graceful and well formed figure to advantage
+============ ASR =============
+he was dressed in a tunic of flowers which set off his graceful and well formed figure to advantage
+
+for utt 7127_75946_000045_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+far from it sire your majesty having given no directions about it the musicians have retained it
+============ ASR =============
+far from it sire your majesty having given no directions about it the musicians have retained it
+
+for utt 7127_75947_000006_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the king remained for a moment to enjoy a triumph as complete as it could possibly be
+============ ASR =============
+the king remained for a moment to enjoy a triumph as complete as it could possibly be
+
+for utt 7127_75947_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+upon this madame deigned to turn her eyes languishingly towards the comte observing
+============ ASR =============
+upon this madame deigned to turn her eyes languishingly towards the comte observing
+
+for utt 7127_75947_000010_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes the character which your royal highness assumed is in perfect harmony with your own
+============ ASR =============
+yes the character which your royal highness assumed is in perfect harmony with your own
+
+for utt 7127_75947_000034_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+there cannot be a doubt he received you kindly for in fact you returned without his permission
+============ ASR =============
+there cannot be a doubt he received you kindly for in fact you returned without his permission
+
+for utt 7127_75947_000071_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes but if she should have understood and understood too well she may talk
+============ ASR =============
+yes but if she should have understood and understood too well she may talk
+
+for utt 7127_75947_000082_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the 3 young girls on their side reached the outskirts of the park every path of which they well knew
+============ ASR =============
+the 3 young girls on their side reached the outskirts of the park every path of which they well knew
+
+for utt 7176_88083_000002_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+moreover he was not in the situation or the surroundings which one is wont to associate with ducks
+============ ASR =============
+moreover he was not in the situation or the surroundings which one is wont to associate with ducks
+
+for utt 7176_88083_000004_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the duck was a handsome male of the red breasted merganser family and the absorbing interest of his life was fish
+============ ASR =============
+the duck was a handsome male of the red breasted merganser family and the absorbing interest of his life was fish
+
+for utt 7176_88083_000006_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but here he was at a terrible disadvantage as compared with the owls hawks and eagles
+============ ASR =============
+but here he was at a terrible disadvantage as compared with the owls hawks and eagles
+
+for utt 7176_88083_000006_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+had he taken such a prize he could not have profited by it having no means of tearing it to pieces
+============ ASR =============
+had he taken such a prize he could not have profited by it having no means of tearing it to pieces
+
+for utt 7176_88083_000011_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it was enough however and the unhappy teal was hurled earthward flapping through the tips of the branches
+============ ASR =============
+it was enough however and the unhappy teal was hurled earthward flapping through the tips of the branches
+
+for utt 7176_88083_000012_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+as it chanced however the victim came down with a thud almost beneath the whiskered nose of the wildcat
+============ ASR =============
+as it chanced however the victim came down with a thud almost beneath the whiskered nose of the wildcat
+
+for utt 7176_88083_000012_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the cat growled softly picked up the prize in her jaws and trotted into the bushes to devour it
+============ ASR =============
+the cat growled softly picked up the prize in her jaws and trotted into the bushes to devour it
+
+for utt 7176_88083_000015_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+with only head and wings above the mad smother he flapped onward frantically beating down the foam about him
+============ ASR =============
+with only head and wings above the mad smother he flapped onward frantically beating down the foam about him
+
+for utt 7176_88083_000017_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+where the waves for an instant sank they came closer but not quite within grasping reach
+============ ASR =============
+where the waves for an instant sank they came closer but not quite within grasping reach
+
+for utt 7176_88083_000017_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the marauder from the upper air was waiting till his quarry should reach less turbulent waters
+============ ASR =============
+the marauder from the upper air was waiting till his quarry should reach less turbulent waters
+
+for utt 7176_88083_000018_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the wily drake had plunged with the plunge of the fall itself and was now darting onward at a safe depth
+============ ASR =============
+the wily drake had plunged with the plunge of the fall itself and was now darting onward at a safe depth
+
+for utt 7176_88083_000022_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+just as he made his cast he saw the fleeing drake and the pursuing hawk come round the bend
+============ ASR =============
+just as he made his cast he saw the fleeing drake and the pursuing hawk come round the bend
+
+for utt 7176_88083_000023_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the drag upon his beak and the light check upon his wings were inexplicable to him and appalling
+============ ASR =============
+the drag upon his beak and the light check upon his wings were inexplicable to him and appalling
+
+for utt 7176_88083_000024_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he dived and caught it came to the surface and swallowed it much refreshed he looked about him
+============ ASR =============
+he dived and caught it came to the surface and swallowed it much refreshed he looked about him
+
+for utt 7176_92135_000006_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+can you give me a few hints suppose you spoke to me like this then i could do something for you
+============ ASR =============
+can you give me a few hints suppose you spoke to me like this then i could do something for you
+
+for utt 7176_92135_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and so on till you get to the end when ophelia might say ah yes or something non committal of that sort
+============ ASR =============
+and so on till you get to the end when ophelia might say ah yes or something non committal of that sort
+
+for utt 7176_92135_000018_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+what you want is to make it clear that you are conveying hamlet is thoughts to the audience in rather a clever manner
+============ ASR =============
+what you want is to make it clear that you are conveying hamlet is thoughts to the audience in rather a clever manner
+
+for utt 7176_92135_000055_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the answer to this will depend upon the length of the play for upon the length depends the hour at which the curtain rises
+============ ASR =============
+the answer to this will depend upon the length of the play for upon the length depends the hour at which the curtain rises
+
+for utt 7176_92135_000056_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+then the curtain rises and it is apparent that we are assisting at an at home of considerable splendor
+============ ASR =============
+then the curtain rises and it is apparent that we are assisting at an at home of considerable splendor
+
+for utt 7176_92135_000070_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+let your actors have tea by all means but see that it is a properly histrionic tea
+============ ASR =============
+let your actors have tea by all means but see that it is a properly histrionic tea
+
+for utt 7729_102255_000010_000014
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+they were not only well armed and supplied but wrought up to the highest pitch of partisan excitement
+============ ASR =============
+they were not only well armed and supplied but wrought up to the highest pitch of partisan excitement
+
+for utt 7729_102255_000012_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the people of lawrence without any great difficulty obtained daily information concerning the hostile camps
+============ ASR =============
+the people of lawrence without any great difficulty obtained daily information concerning the hostile camps
+
+for utt 7729_102255_000012_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+with the advantage of its defensive position lawrence was as strong as the sheriff is mob
+============ ASR =============
+with the advantage of its defensive position lawrence was as strong as the sheriff is mob
+
+for utt 7729_102255_000016_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the firm defensive attitude of the people of lawrence had produced its effect
+============ ASR =============
+the firm defensive attitude of the people of lawrence had produced its effect
+
+for utt 7729_102255_000016_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the leaders of the conspiracy became distrustful of their power to crush the town
+============ ASR =============
+the leaders of the conspiracy became distrustful of their power to crush the town
+
+for utt 7729_102255_000016_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+in the missouri camp while the leaders became alarmed the men grew insubordinate
+============ ASR =============
+in the missouri camp while the leaders became alarmed the men grew insubordinate
+
+for utt 7729_102255_000018_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+neither party was willing to yield honestly nor ready to fight manfully
+============ ASR =============
+neither party was willing to yield honestly nor ready to fight manfully
+
+for utt 7729_102255_000021_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the truce patched up by this lawrence treaty was of comparatively short duration
+============ ASR =============
+the truce patched up by this lawrence treaty was of comparatively short duration
+
+for utt 7729_102255_000025_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the people of lawrence denounced the deed but the sheriff hoarded up the score for future revenge
+============ ASR =============
+the people of lawrence denounced the deed but the sheriff hoarded up the score for future revenge
+
+for utt 7729_102255_000028_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+their distinctive characters however display one broad and unfailing difference
+============ ASR =============
+their distinctive characters however display one broad and unfailing difference
+
+for utt 7729_102255_000034_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+10 days were consumed in these negotiations but the spirit of vengeance refused to yield
+============ ASR =============
+10 days were consumed in these negotiations but the spirit of vengeance refused to yield
+
+for utt 8224_274384_000005_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was particularly attentive to the behavior of their preachers on whom all depended
+============ ASR =============
+he was particularly attentive to the behavior of their preachers on whom all depended
+
+for utt 8224_274384_000006_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+why dost thou tyrant boast thyself thy wicked deeds to praise
+============ ASR =============
+why dost thou tyrant boast thyself thy wicked deeds to praise
+
+for utt 8224_274384_000017_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yet were they little worse than what were insisted on before the battle of naseby
+============ ASR =============
+yet were they little worse than what were insisted on before the battle of naseby
+
+for utt 8230_279154_000004_000006
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+how then are we to find any way of comparing the present image and the past sensation
+============ ASR =============
+how then are we to find any way of comparing the present image and the past sensation
+
+for utt 8230_279154_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i am not suggesting that the non existence of the past should be entertained as a serious hypothesis
+============ ASR =============
+i am not suggesting that the non existence of the past should be entertained as a serious hypothesis
+
+for utt 8230_279154_000011_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it might be suggested that vagueness is the required characteristic but i do not think this is the case
+============ ASR =============
+it might be suggested that vagueness is the required characteristic but i do not think this is the case
+
+for utt 8230_279154_000011_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+in such a case we distrust our image in spite of its being unusually clear
+============ ASR =============
+in such a case we distrust our image in spite of its being unusually clear
+
+for utt 8230_279154_000011_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+some images like some sensations feel very familiar while others feel strange
+============ ASR =============
+some images like some sensations feel very familiar while others feel strange
+
+for utt 8230_279154_000017_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+but the rejection of the subject renders some more complicated theory necessary
+============ ASR =============
+but the rejection of the subject renders some more complicated theory necessary
+
+for utt 8230_279154_000017_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+remembering has to be a present occurrence in some way resembling or related to what is remembered
+============ ASR =============
+remembering has to be a present occurrence in some way resembling or related to what is remembered
+
+for utt 8230_279154_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+some points may be taken as fixed and such as any theory of memory must arrive at
+============ ASR =============
+some points may be taken as fixed and such as any theory of memory must arrive at
+
+for utt 8230_279154_000018_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+nevertheless in spite of the risk of error precision is the goal at which we must aim
+============ ASR =============
+nevertheless in spite of the risk of error precision is the goal at which we must aim
+
+for utt 8230_279154_000019_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the 1st of our vague but indubitable data is that there is knowledge of the past
+============ ASR =============
+the 1st of our vague but indubitable data is that there is knowledge of the past
+
+for utt 8230_279154_000021_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+these considerations however are taking us away from psychology to which we must now return
+============ ASR =============
+these considerations however are taking us away from psychology to which we must now return
+
+for utt 8230_279154_000022_000007
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+when we have once described the event the words we have used easily become habitual
+============ ASR =============
+when we have once described the event the words we have used easily become habitual
+
+for utt 8230_279154_000024_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the sort of memory with which we are here concerned is the sort which is a form of knowledge
+============ ASR =============
+the sort of memory with which we are here concerned is the sort which is a form of knowledge
+
+for utt 8230_279154_000027_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+we recognize our friend jones we know cats and dogs when we see them and so on
+============ ASR =============
+we recognize our friend jones we know cats and dogs when we see them and so on
+
+for utt 8455_210777_000003_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and what hope had there been what reasonable expectation that the system should have been allowed fair play
+============ ASR =============
+and what hope had there been what reasonable expectation that the system should have been allowed fair play
+
+for utt 8455_210777_000012_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i must by no means show in such company as was now present the strong feeling which pervaded my own mind
+============ ASR =============
+i must by no means show in such company as was now present the strong feeling which pervaded my own mind
+
+for utt 8455_210777_000014_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this was a pretty little speech enough and received the eager compliments of the officers of the john bright
+============ ASR =============
+this was a pretty little speech enough and received the eager compliments of the officers of the john bright
+
+for utt 8455_210777_000015_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+jack had been standing in the far corner of the room talking to eva and was now reduced to silence by his praises
+============ ASR =============
+jack had been standing in the far corner of the room talking to eva and was now reduced to silence by his praises
+
+for utt 8455_210777_000022_000005
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+when the president of the republic has his health drunk it is i conceive his duty to do so
+============ ASR =============
+when the president of the republic has his health drunk it is i conceive his duty to do so
+
+for utt 8455_210777_000034_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and that in opposition to the wishes as i understand of a large proportion of your fellow citizens
+============ ASR =============
+and that in opposition to the wishes as i understand of a large proportion of your fellow citizens
+
+for utt 8455_210777_000040_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+and you are i am aware sufficiently popular with the people here to enable you to do so
+============ ASR =============
+and you are i am aware sufficiently popular with the people here to enable you to do so
+
+for utt 8455_210777_000049_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i was to be taken away and carried to england or elsewhere or drowned upon the voyage it mattered not which
+============ ASR =============
+i was to be taken away and carried to england or elsewhere or drowned upon the voyage it mattered not which
+
+for utt 8455_210777_000050_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+now at the close of the 20th century could oppression be carried to such a height as this
+============ ASR =============
+now at the close of the 20th century could oppression be carried to such a height as this
+
+for utt 8455_210777_000061_000004
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the country has since undoubtedly prospered and in a material point of view has given us no grounds for regret
+============ ASR =============
+the country has since undoubtedly prospered and in a material point of view has given us no grounds for regret
+
+for utt 8455_210777_000079_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+all this i could hardly explain to him as i should thus be giving to him the strongest evidence against my own philosophy
+============ ASR =============
+all this i could hardly explain to him as i should thus be giving to him the strongest evidence against my own philosophy
+
+for utt 8463_287645_000003_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+nor was he all muscle by a great deal he was well balanced as to mother wit and shrewdness
+============ ASR =============
+nor was he all muscle by a great deal he was well balanced as to mother wit and shrewdness
+
+for utt 8463_287645_000030_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he hated everything like slavery and as young as he was he had already made 5 attempts to escape
+============ ASR =============
+he hated everything like slavery and as young as he was he had already made 5 attempts to escape
+
+for utt 8463_294828_000014_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+even so i had just returned from an arduous journey exhausted and badly needing a rest
+============ ASR =============
+even so i had just returned from an arduous journey exhausted and badly needing a rest
+
+for utt 8463_294828_000022_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+he was a fanatic on formality and he only addressed me in the 3rd person to the point where it got tiresome
+============ ASR =============
+he was a fanatic on formality and he only addressed me in the 3rd person to the point where it got tiresome
+
+for utt 8463_294828_000038_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+yes we are certainly i replied evasively but after we make a detour
+============ ASR =============
+yes we are certainly i replied evasively but after we make a detour
+
+for utt 8463_294828_000047_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i left instructions for shipping my containers of stuffed animals and dried plants to paris france
+============ ASR =============
+i left instructions for shipping my containers of stuffed animals and dried plants to paris france
+
+for utt 8463_294828_000067_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+lincoln until it reached the waters of the hudson river at the tip of the long peninsula that forms new york city
+============ ASR =============
+lincoln until it reached the waters of the hudson river at the tip of the long peninsula that forms new york city
+
+for utt 8555_284447_000010_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+my guards are not to be trusted and i do not mean to let you out of my sight again until you are patched
+============ ASR =============
+my guards are not to be trusted and i do not mean to let you out of my sight again until you are patched
+
+for utt 8555_284447_000013_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+invisible trot followed soberly after them still wondering what she could do to save her friend
+============ ASR =============
+invisible trot followed soberly after them still wondering what she could do to save her friend
+
+for utt 8555_284447_000018_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the room of the great knife was high and big and around it ran rows of benches for the spectators to sit upon
+============ ASR =============
+the room of the great knife was high and big and around it ran rows of benches for the spectators to sit upon
+
+for utt 8555_284447_000018_000003
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+therefore her majesty paid no attention to anyone and no one paid any attention to her
+============ ASR =============
+therefore her majesty paid no attention to anyone and no one paid any attention to her
+
+for utt 8555_284447_000020_000002
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+these plumes waved gracefully in the air with every mincing step the princesses took
+============ ASR =============
+these plumes waved gracefully in the air with every mincing step the princesses took
+
+for utt 8555_284447_000036_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+suddenly there was a noise in the corridor and evidence of scuffling and struggling
+============ ASR =============
+suddenly there was a noise in the corridor and evidence of scuffling and struggling
+
+for utt 8555_284447_000047_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+the soldiers again rolled the frame in position having 1st pulled the great knife once more to the top of the derrick
+============ ASR =============
+the soldiers again rolled the frame in position having 1st pulled the great knife once more to the top of the derrick
+
+for utt 8555_284449_000007_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+in this order they proceeded to the main gate which trot ordered the guards to throw wide open
+============ ASR =============
+in this order they proceeded to the main gate which trot ordered the guards to throw wide open
+
+for utt 8555_284449_000028_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+then she gave rosalie back her magic ring thanking the kind witch for all she had done for them
+============ ASR =============
+then she gave rosalie back her magic ring thanking the kind witch for all she had done for them
+
+for utt 8555_284449_000029_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+i will always be queen of sky island but the pink and blue countries must each have a ruler
+============ ASR =============
+i will always be queen of sky island but the pink and blue countries must each have a ruler
+
+for utt 8555_284449_000053_000001
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+it is not a very pretty cabin and the furniture is cheap and common but i am sure it is good enough for this wicked man and his family
+============ ASR =============
+it is not a very pretty cabin and the furniture is cheap and common but i am sure it is good enough for this wicked man and his family
+
+for utt 8555_284449_000057_000000
+WER = 0.00 %; # SUB = 0; # DEL = 0; # INS = 0
+============ GT ===============
+this was done the once royal family departing from the palace with shamed and downcast looks
+============ ASR =============
+this was done the once royal family departing from the palace with shamed and downcast looks
+
+Total WER: 2.449163015391529 %; SUB = 1.7975508369846085 %; DEL = 0.3932142455903831 %; INS = 0.25839793281653745 %

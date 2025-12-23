@@ -18,6 +18,7 @@
 import math
 from typing import Tuple, Union
 
+from cosyvoice.transformer.kernel.rotary import build_rotary_cos_sin, apply_rotary_emb
 import torch
 import torch.nn.functional as F
 import numpy as np
@@ -300,3 +301,39 @@ class EspnetRelPositionalEncoding(torch.nn.Module):
                 self.pe.size(1) // 2 - size - offset + 1: self.pe.size(1) // 2 + size + offset,
             ]
         return pos_emb
+
+class RotaryPositionalEncoding(torch.nn.Module):
+    """
+    Rotary Positional Encoding (RoPE) module.
+
+    Returns x unchanged (modulo dropout) and rel_pos=(cos,sin) pair for attention.
+    """
+    def __init__(self, d_model: int, dropout_rate: float, max_len: int = 5000, n_heads: int = 8):
+        super().__init__()
+        self.d_model = d_model
+        self.dropout = torch.nn.Dropout(p=dropout_rate)
+        self.max_len = max_len
+        self.n_heads = n_heads
+        self.pe = None
+
+    def forward(self, x: torch.Tensor, offset: Union[int, torch.Tensor] = 0) -> Tuple[torch.Tensor, Tuple[torch.Tensor, torch.Tensor]]:
+        B, T, D = x.shape
+        head_dim = D // (self.n_heads * 1)  # apply_rotary_emb uses full head_dim, not halved
+        # clamp
+        seq_len = T + (offset if isinstance(offset,int) else int(offset.max()))
+        seq_len = min(seq_len, self.max_len)
+        cos, sin = build_rotary_cos_sin(seq_len, head_dim // 2, x.device, x.dtype)
+        # RoPE expects rotary_dim=head_dim, cos/sin of size [seq_len, rotary_dim/2]
+        # offset handling
+        if isinstance(offset, int):
+            cos = cos[offset:offset+T]
+            sin = sin[offset:offset+T]
+        else:
+            print("???")
+            cos = cos[:T]
+            sin = sin[:T]
+        return self.dropout(x), (cos, sin)
+    # def position_encoding(self,
+    #                       offset: Union[int, torch.Tensor],
+    #                       size: int) -> torch.Tensor:
+        

@@ -50,3 +50,13 @@ pretrained_models/*
 *_pb2_grpc.py
 *_pb2.py
 *.tar
+
+docker*
+collected_wavs
+ckpt
+data_save
+infer
+train_grpo_data
+long_wavs
+pretrain_models_cosyvoice2
+pretrained_models_cosyvoice1

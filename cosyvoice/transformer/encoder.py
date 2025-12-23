@@ -23,6 +23,7 @@ import torch.utils.checkpoint as ckpt
 from cosyvoice.transformer.convolution import ConvolutionModule
 from cosyvoice.transformer.encoder_layer import TransformerEncoderLayer
 from cosyvoice.transformer.encoder_layer import ConformerEncoderLayer
+from cosyvoice.transformer.encoder_layer import DiffTransformerEncoderLayer
 from cosyvoice.transformer.positionwise_feed_forward import PositionwiseFeedForward
 from cosyvoice.utils.class_utils import (
     COSYVOICE_EMB_CLASSES,
@@ -33,6 +34,7 @@ from cosyvoice.utils.class_utils import (
 from cosyvoice.utils.mask import make_pad_mask
 from cosyvoice.utils.mask import add_optional_chunk_mask
 
+from cosyvoice.transformer.kernel.rotary import build_rotary_cos_sin
 
 class BaseEncoder(torch.nn.Module):
 
@@ -104,7 +106,7 @@ class BaseEncoder(torch.nn.Module):
         self.use_dynamic_chunk = use_dynamic_chunk
         self.use_dynamic_left_chunk = use_dynamic_left_chunk
         self.gradient_checkpointing = gradient_checkpointing
-
+        self.get_rel_pos = False
     def output_size(self) -> int:
         return self._output_size
 
@@ -143,6 +145,13 @@ class BaseEncoder(torch.nn.Module):
         if self.global_cmvn is not None:
             xs = self.global_cmvn(xs)
         xs, pos_emb, masks = self.embed(xs, masks)
+
+        if self.get_rel_pos == True:
+            seq_len = xs.size(1)
+            head_dim = self.encoders[0].self_attn.head_dim // 2
+            cos, sin = build_rotary_cos_sin(seq_len, head_dim, device=xs.device, dtype=xs.dtype)
+            pos_emb = (cos,sin)
+
         mask_pad = masks  # (B, 1, T/subsample_rate)
         chunk_masks = add_optional_chunk_mask(xs, masks,
                                               self.use_dynamic_chunk,
@@ -163,7 +172,7 @@ class BaseEncoder(torch.nn.Module):
         return xs, masks
 
     def forward_layers(self, xs: torch.Tensor, chunk_masks: torch.Tensor,
-                       pos_emb: torch.Tensor,
+                       pos_emb,
                        mask_pad: torch.Tensor) -> torch.Tensor:
         for layer in self.encoders:
             xs, chunk_masks, _, _ = layer(xs, chunk_masks, pos_emb, mask_pad)
@@ -172,7 +181,7 @@ class BaseEncoder(torch.nn.Module):
     @torch.jit.unused
     def forward_layers_checkpointed(self, xs: torch.Tensor,
                                     chunk_masks: torch.Tensor,
-                                    pos_emb: torch.Tensor,
+                                    pos_emb,
                                     mask_pad: torch.Tensor) -> torch.Tensor:
         for layer in self.encoders:
             xs, chunk_masks, _, _ = ckpt.checkpoint(layer.__call__, xs,
@@ -232,40 +241,75 @@ class BaseEncoder(torch.nn.Module):
         # NOTE(xcsong): Before embed, shape(xs) is (b=1, time, mel-dim)
         xs, pos_emb, _ = self.embed(xs, tmp_masks, offset)
         # NOTE(xcsong): After  embed, shape(xs) is (b=1, chunk_size, hidden-dim)
-        elayers, cache_t1 = att_cache.size(0), att_cache.size(2)
+        if self.get_rel_pos == False:
+            elayers, cache_t1 = att_cache.size(0), att_cache.size(2)
+        else:
+            if isinstance(att_cache, torch.Tensor):
+                elayers, cache_t1 = att_cache.size(0), att_cache.size(2)
+            else:
+                elayers, cache_t1 = len(att_cache), att_cache[0][0].size(2)
+
+
         chunk_size = xs.size(1)
         attention_key_size = cache_t1 + chunk_size
-        pos_emb = self.embed.position_encoding(offset=offset - cache_t1,
-                                               size=attention_key_size)
+        # pos_emb = self.embed.position_encoding(offset=offset - cache_t1,
+        #                                        size=attention_key_size)
+        if not (offset == 0): 
+            assert offset == cache_t1
         if required_cache_size < 0:
             next_cache_start = 0
         elif required_cache_size == 0:
             next_cache_start = attention_key_size
         else:
             next_cache_start = max(attention_key_size - required_cache_size, 0)
+        if self.get_rel_pos == True:
+            seq_len = xs.size(1) + offset
+            head_dim = self.encoders[0].self_attn.head_dim // 2
+            cos, sin = build_rotary_cos_sin(seq_len, head_dim, device=xs.device, dtype=xs.dtype)
+            B, T, D = xs.shape
+            cos = cos[offset:offset+T]
+            sin = sin[offset:offset+T]
+            pos_emb = (cos,sin)
+            att_mask = None
+            if (att_cache is None) or isinstance(att_cache, torch.Tensor):
+                k_cache = torch.zeros((0, 0, 0, 0), device=xs.device)
+                v_cache = torch.zeros((0, 0, 0, 0), device=xs.device)
+                att_cache = (k_cache, v_cache)
         r_att_cache = []
         r_cnn_cache = []
         for i, layer in enumerate(self.encoders):
             # NOTE(xcsong): Before layer.forward
             #   shape(att_cache[i:i + 1]) is (1, head, cache_t1, d_k * 2),
             #   shape(cnn_cache[i])       is (b=1, hidden-dim, cache_t2)
-            xs, _, new_att_cache, new_cnn_cache = layer(
-                xs,
-                att_mask,
-                pos_emb,
-                att_cache=att_cache[i:i + 1] if elayers > 0 else att_cache,
-                cnn_cache=cnn_cache[i] if cnn_cache.size(0) > 0 else cnn_cache)
+            if self.get_rel_pos == False:
+                xs, _, new_att_cache, new_cnn_cache = layer(
+                    xs,
+                    att_mask,
+                    pos_emb,
+                    att_cache=att_cache[i:i + 1] if elayers > 0 else att_cache,
+                    cnn_cache=cnn_cache[i] if cnn_cache.size(0) > 0 else cnn_cache)
+            else:
+                xs, _, new_att_cache, new_cnn_cache = layer(
+                    xs,
+                    att_mask,
+                    pos_emb,
+                    att_cache=att_cache[i] if elayers > 0 else att_cache,
+                    cnn_cache=cnn_cache[i] if cnn_cache.size(0) > 0 else cnn_cache)
             # NOTE(xcsong): After layer.forward
             #   shape(new_att_cache) is (1, head, attention_key_size, d_k * 2),
             #   shape(new_cnn_cache) is (b=1, hidden-dim, cache_t2)
-            r_att_cache.append(new_att_cache[:, :, next_cache_start:, :])
+            if self.get_rel_pos == False:
+                r_att_cache.append(new_att_cache[:, :, next_cache_start:, :])
+            else:
+                r_att_cache.append((new_att_cache[0][:,:, next_cache_start:, :], new_att_cache[1][:,:, next_cache_start:, :]))
             r_cnn_cache.append(new_cnn_cache.unsqueeze(0))
         if self.normalize_before:
             xs = self.after_norm(xs)
 
         # NOTE(xcsong): shape(r_att_cache) is (elayers, head, ?, d_k * 2),
         #   ? may be larger than cache_t1, it depends on required_cache_size
-        r_att_cache = torch.cat(r_att_cache, dim=0)
+        if self.get_rel_pos == False:
+            r_att_cache = torch.cat(r_att_cache, dim=0)
         # NOTE(xcsong): shape(r_cnn_cache) is (e, b=1, hidden-dim, cache_t2)
         r_cnn_cache = torch.cat(r_cnn_cache, dim=0)
 
@@ -382,7 +426,87 @@ class TransformerEncoder(BaseEncoder):
                                         dropout_rate, activation),
                 dropout_rate, normalize_before) for _ in range(num_blocks)
         ])
+        self.get_rel_pos = False
 
+class DiffTransformerEncoder(BaseEncoder):
+    """
+    Diff Transformer encoder module using differential attention layers.
+
+    Args:
+        input_size (int): Dimension of input features.
+        output_size (int): Model hidden dimension. Default: 256.
+        attention_heads (int): Number of attention heads. Default: 4.
+        linear_units (int): Inner dimension of feed-forward. Default: 2048.
+        num_blocks (int): Number of encoder layers. Default: 6.
+        dropout_rate (float): Dropout probability. Default: 0.1.
+        positional_dropout_rate (float): Dropout after positional encoding. Default: 0.1.
+        attention_dropout_rate (float): Dropout on attention weights. Default: 0.0.
+        input_layer (str): Type of input layer (e.g., conv2d). Default: "conv2d".
+        pos_enc_layer_type (str): Positional encoding type. Default: "abs_pos".
+        normalize_before (bool): If True, apply RMSNorm before sub-blocks. Default: True.
+        static_chunk_size (int): Static chunk size for streaming. Default: 0.
+        use_dynamic_chunk (bool): Use dynamic chunking. Default: False.
+        global_cmvn (nn.Module): Global CMVN module. Default: None.
+        use_dynamic_left_chunk (bool): Use dynamic left chunk. Default: False.
+        activation_type (str): Key for activation function. Default: "relu".
+        gradient_checkpointing (bool): Use gradient checkpointing. Default: False.
+    """
+    def __init__(
+        self,
+        input_size: int,
+        output_size: int = 256,
+        attention_heads: int = 4,
+        linear_units: int = 2048,
+        num_blocks: int = 6,
+        dropout_rate: float = 0.1,
+        positional_dropout_rate: float = 0.1,
+        attention_dropout_rate: float = 0.0,
+        input_layer: str = "conv2d",
+        pos_enc_layer_type: str = "abs_pos",
+        normalize_before: bool = True,
+        static_chunk_size: int = 0,
+        use_dynamic_chunk: bool = False,
+        global_cmvn: torch.nn.Module = None,
+        use_dynamic_left_chunk: bool = False,
+        activation_type: str = "relu",
+        gradient_checkpointing: bool = False,
+    ):
+        # Initialize base encoder components (embedding, positional encoding, CMVN, etc.)
+        super().__init__(
+            input_size=input_size,
+            output_size=output_size,
+            attention_heads=attention_heads,
+            linear_units=linear_units,
+            num_blocks=num_blocks,
+            dropout_rate=dropout_rate,
+            positional_dropout_rate=positional_dropout_rate,
+            attention_dropout_rate=attention_dropout_rate,
+            input_layer=input_layer,
+            pos_enc_layer_type=pos_enc_layer_type,
+            normalize_before=normalize_before,
+            static_chunk_size=static_chunk_size,
+            use_dynamic_chunk=use_dynamic_chunk,
+            global_cmvn=global_cmvn,
+            use_dynamic_left_chunk=use_dynamic_left_chunk,
+            gradient_checkpointing=gradient_checkpointing,
+        )
+        # Activation instance for feed-forward networks
+        activation = COSYVOICE_ACTIVATION_CLASSES[activation_type]()
+        # Build differential encoder layers
+        self.encoders = torch.nn.ModuleList([
+            DiffTransformerEncoderLayer(
+                size=output_size,
+                depth=i,
+                num_heads=attention_heads,
+                num_kv_heads=None,
+                feed_forward=PositionwiseFeedForward(
+                    output_size, linear_units, dropout_rate, activation
+                ),
+                dropout_rate=dropout_rate,
+                normalize_before=normalize_before,
+            ) for i in range(num_blocks)
+        ])
+        self.get_rel_pos = True
 
 class ConformerEncoder(BaseEncoder):
     """Conformer encoder module."""
@@ -472,3 +596,4 @@ class ConformerEncoder(BaseEncoder):
                 normalize_before,
             ) for _ in range(num_blocks)
         ])
+        self.get_rel_pos = False

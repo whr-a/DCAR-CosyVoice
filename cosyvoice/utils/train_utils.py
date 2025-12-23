@@ -97,7 +97,7 @@ def wrap_cuda_model(args, model):
     if args.train_engine == "torch_ddp":  # native pytorch ddp
         assert (torch.cuda.is_available())
         model.cuda()
-        model = torch.nn.parallel.DistributedDataParallel(model, find_unused_parameters=True)
+        model = torch.nn.parallel.DistributedDataParallel(model, find_unused_parameters=False)
     else:
         if int(os.environ.get('RANK', 0)) == 0:
             logging.info("Estimating model states memory needs (zero2)...")
@@ -199,7 +199,9 @@ def save_model(model, model_name, info_dict):
 
     if info_dict["train_engine"] == "torch_ddp":
         if rank == 0:
-            torch.save({**model.module.state_dict(), 'epoch': info_dict['epoch'], 'step': info_dict['step']}, save_model_path)
+            net = model.module if hasattr(model, "module") and model is not model.module else model
+
+            torch.save({**net.state_dict(), 'epoch': info_dict['epoch'], 'step': info_dict['step']}, save_model_path)
     else:
         with torch.no_grad():
             model.save_checkpoint(save_dir=model_dir,
@@ -221,9 +223,22 @@ def cosyvoice_join(group_join, info_dict):
 
     if info_dict["batch_idx"] != 0:
         # we try to join all rank in both ddp and deepspeed mode, in case different rank has different lr
+        # try:
+        #     dist.monitored_barrier(group=group_join,
+        #                            timeout=group_join.options._timeout)
         try:
-            dist.monitored_barrier(group=group_join,
-                                   timeout=group_join.options._timeout)
+            # 如果我们传进来的是 wrapper，就用它的 _pg；否则直接用它
+            real_group = getattr(group_join, "_pg", group_join)
+            # timeout 存在 wrapper.options._timeout
+            timeout = getattr(group_join, "options", None)
+            if timeout is None:
+                # 回退到一个默认值
+                from types import SimpleNamespace
+                timeout = SimpleNamespace(_timeout=datetime.timedelta(seconds=60))
+            dist.monitored_barrier(
+                group=real_group,
+                timeout=timeout._timeout,
+            )
             return False
         except RuntimeError as e:
             logging.info("Detected uneven workload distribution: {}\n".format(e) +
@@ -247,7 +262,8 @@ def batch_forward(model, batch, scaler, info_dict):
         dtype = torch.float32
 
     if info_dict['train_engine'] == 'torch_ddp':
-        autocast = torch.cuda.amp.autocast(enabled=scaler is not None)
+        # autocast = torch.cuda.amp.autocast(enabled=scaler is not None)
+        autocast = torch.amp.autocast("cuda", enabled=(scaler is not None))
     else:
         autocast = torch.cuda.amp.autocast(enabled=True, dtype=dtype, cache_enabled=False)
 

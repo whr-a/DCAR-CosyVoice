@@ -21,7 +21,8 @@ from typing import Tuple
 
 import torch
 from torch import nn
-
+import torch.nn.functional as F
+from cosyvoice.transformer.kernel.rotary import build_rotary_cos_sin, apply_rotary_emb
 
 class MultiHeadedAttention(nn.Module):
     """Multi-Head Attention layer.
@@ -109,9 +110,11 @@ class MultiHeadedAttention(nn.Module):
             mask = mask.unsqueeze(1).eq(0)  # (batch, 1, *, time2)
             # For last chunk, time2 might be larger than scores.size(-1)
             mask = mask[:, :, :, :scores.size(-1)]  # (batch, 1, *, time2)
-            scores = scores.masked_fill(mask, -float('inf'))
+            tot_mask = torch.zeros((scores.shape[0], 1, scores.shape[2], scores.shape[3]), dtype=torch.bool, device = mask.device)
+            tot_mask[:, :, :, scores.size(-1) - mask.size(-1):] = mask
+            scores = scores.masked_fill(tot_mask, -float('inf'))
             attn = torch.softmax(scores, dim=-1).masked_fill(
-                mask, 0.0)  # (batch, head, time1, time2)
+                tot_mask, 0.0)  # (batch, head, time1, time2)
         # NOTE(xcsong): When will `if mask.size(2) > 0` be False?
         #   1. onnx(16/-1, -1/-1, 16/0)
         #   2. jit (16/-1, -1/-1, 16/0, 16/4)
@@ -316,15 +319,56 @@ class RelPositionMultiHeadedAttention(MultiHeadedAttention):
         # as described in https://arxiv.org/abs/1901.02860 Section 3.3
         # (batch, head, time1, time2)
         matrix_ac = torch.matmul(q_with_bias_u, k.transpose(-2, -1))
-
         # compute matrix b and matrix d
         # (batch, head, time1, time2)
         matrix_bd = torch.matmul(q_with_bias_v, p.transpose(-2, -1))
         # NOTE(Xiang Lyu): Keep rel_shift since espnet rel_pos_emb is used
         if matrix_ac.shape != matrix_bd.shape:
             matrix_bd = self.rel_shift(matrix_bd)
-
         scores = (matrix_ac + matrix_bd) / math.sqrt(
             self.d_k)  # (batch, head, time1, time2)
 
         return self.forward_attention(v, scores, mask), new_cache
+
+class RotaryMultiHeadedAttention(nn.Module):
+    """
+    Wrapper around MultiHeadedAttention that applies rotary to Q and K.
+    """
+    def __init__(self, n_head: int, n_feat: int, dropout_rate: float, key_bias: bool = True):
+        super().__init__()
+        self.inner = MultiHeadedAttention(n_head, n_feat, dropout_rate, key_bias)
+        self.d_k = n_feat // n_head
+        self.h = n_head
+
+    def forward(self, query: torch.Tensor, key: torch.Tensor, value: torch.Tensor,
+                mask: torch.Tensor = torch.ones((0,0,0), dtype=torch.bool),
+                pos_emb: Tuple[torch.Tensor, torch.Tensor]=(),
+                cache: torch.Tensor = torch.zeros((0,0,0,0))):
+        # pos_emb = (cos, sin)
+        cos, sin = pos_emb
+        # get q,k,v
+
+        q, k, v = self.inner.forward_qkv(query, key, value)  # each [B,h,T,d_k]
+        # apply RoPE: expect shape [B,T,h,d_k]
+        q = q.transpose(1,2)  # [B,T,h,d_k]
+        k = k.transpose(1,2)
+        if cos.dtype != q.dtype:
+            cos = cos.to(q.dtype)
+            sin = sin.to(q.dtype)
+        q = apply_rotary_emb(q, cos, sin, interleaved=False)
+        if cos.dtype != k.dtype:
+            cos = cos.to(k.dtype)
+            sin = sin.to(k.dtype)
+        k = apply_rotary_emb(k, cos, sin, interleaved=False)
+        # back to [B,h,T,d_k]
+        q = q.transpose(1,2)
+        k = k.transpose(1,2)
+        if cache.size(0) > 0:
+            key_cache, value_cache = torch.split(cache, cache.size(-1)//2, dim=-1)
+            k = torch.cat([key_cache, k], dim=2)
+            v = torch.cat([value_cache, v], dim=2)
+        new_cache = torch.cat((k, v), dim=-1)
+        # recompute scores
+        scores = torch.matmul(q, k.transpose(-2,-1)) / math.sqrt(self.d_k)
+        out = self.inner.forward_attention(v, scores, mask)
+        return out, new_cache

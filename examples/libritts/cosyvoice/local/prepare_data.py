@@ -13,14 +13,25 @@ def main():
 
     utt2wav, utt2text, utt2spk, spk2utt = {}, {}, {}, {}
     for wav in tqdm(wavs):
-        txt = wav.replace('.wav', '.normalized.txt')
-        if not os.path.exists(txt):
-            logger.warning('{} do not exsist'.format(txt))
-            continue
-        with open(txt) as f:
-            content = ''.join(l.replace('\n', '') for l in f.readline())
+        base_name = os.path.basename(wav)
+        parts = base_name.split('_')
+        tsv_file_name = '_'.join(parts[:2]) + '.book.tsv'
+        tsv_file_path = os.path.join(os.path.dirname(wav), tsv_file_name)
         utt = os.path.basename(wav).replace('.wav', '')
         spk = utt.split('_')[0]
+        if not os.path.exists(tsv_file_path):
+            logger.warning('{} do not exsist'.format(tsv_file_path))
+            continue
+        content = None
+        with open(tsv_file_path, 'r', encoding='utf-8') as f:
+            for line in f:
+                line_parts = line.strip().split('\t')
+                if len(line_parts) >= 3 and line_parts[0] == utt:
+                    content = line_parts[2]
+                    break
+        if content is None:
+            logger.warning('No matching entry found for {} in {}'.format(utt, tsv_file_path))
+            continue
         utt2wav[utt] = wav
         utt2text[utt] = content
         utt2spk[utt] = spk

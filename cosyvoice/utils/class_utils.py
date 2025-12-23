@@ -27,9 +27,12 @@ from cosyvoice.transformer.embedding import (PositionalEncoding,
                                              RelPositionalEncoding,
                                              WhisperPositionalEncoding,
                                              LearnablePositionalEncoding,
-                                             NoPositionalEncoding)
+                                             NoPositionalEncoding,
+                                             RotaryPositionalEncoding)
 from cosyvoice.transformer.attention import (MultiHeadedAttention,
-                                             RelPositionMultiHeadedAttention)
+                                             RelPositionMultiHeadedAttention,
+                                             RotaryMultiHeadedAttention)
+from cosyvoice.transformer.multihead_diffattn import MultiheadDiffAttn
 from cosyvoice.transformer.embedding import EspnetRelPositionalEncoding
 from cosyvoice.transformer.subsampling import LegacyLinearNoSubsampling
 from cosyvoice.llm.llm import TransformerLM, Qwen2LM
@@ -66,11 +69,14 @@ COSYVOICE_EMB_CLASSES = {
     "no_pos": NoPositionalEncoding,
     "abs_pos_whisper": WhisperPositionalEncoding,
     "embed_learnable_pe": LearnablePositionalEncoding,
+    "rope_pos": RotaryPositionalEncoding,
 }
 
 COSYVOICE_ATTENTION_CLASSES = {
     "selfattn": MultiHeadedAttention,
     "rel_selfattn": RelPositionMultiHeadedAttention,
+    "rope_selfattn": RotaryMultiHeadedAttention,
+    "rope_diffattn": MultiheadDiffAttn,
 }
 
 

@@ -1,0 +1,115 @@
+Run inference. Please make sure utt in tts_text is in prompt_data
+Namespace(config='conf/infer_6ahead.yaml', prompt_data='data/test-clean/parquet/data.list', prompt_utt2data='data/test-clean/parquet/utt2data.list', tts_text='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/transcriptions.json', qwen_pretrain_path=None, llm_model='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/exp/cosyvoice_6addhead/llm/torch_ddp/llm_ep20.pt', flow_model='../../../pretrained_models/CosyVoice-300M/flow.pt', hifigan_model='../../../pretrained_models/CosyVoice-300M/hift.pt', gpu=0, mode='sft', result_dir='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/exp/cosyvoice_6mtp_use6_test/test-clean/sft')
+cfm time:  0.5105626583099365
+speech embedding time: 0.00020599365234375
+get lm input: 0.0002663135528564453
+infer time: 0.37735867500305176
+total time------: 0.8883936405181885
+cfm time:  0.002733945846557617
+speech embedding time: 7.367134094238281e-05
+get lm input: 9.512901306152344e-05
+infer time: 0.2577855587005615
+total time------: 0.26068830490112305
+cfm time:  0.002470731735229492
+speech embedding time: 7.748603820800781e-05
+get lm input: 8.249282836914062e-05
+infer time: 0.3198661804199219
+total time------: 0.3224968910217285
+cfm time:  0.002455472946166992
+speech embedding time: 6.628036499023438e-05
+get lm input: 8.893013000488281e-05
+infer time: 0.311495304107666
+total time------: 0.3141059875488281
+cfm time:  0.0023009777069091797
+speech embedding time: 6.723403930664062e-05
+get lm input: 8.034706115722656e-05
+infer time: 0.3224978446960449
+total time------: 0.32494640350341797
+cfm time:  0.0023310184478759766
+speech embedding time: 6.437301635742188e-05
+get lm input: 7.843971252441406e-05
+infer time: 0.3011815547943115
+total time------: 0.30365538597106934
+cfm time:  0.002373933792114258
+speech embedding time: 6.818771362304688e-05
+get lm input: 7.939338684082031e-05
+infer time: 0.32366037368774414
+total time------: 0.32618188858032227
+cfm time:  0.0025184154510498047
+speech embedding time: 6.961822509765625e-05
+get lm input: 8.916854858398438e-05
+infer time: 0.28458237648010254
+total time------: 0.287259578704834
+cfm time:  0.0023336410522460938
+speech embedding time: 6.556510925292969e-05
+get lm input: 7.772445678710938e-05
+infer time: 0.36464977264404297
+total time------: 0.3671267032623291
+cfm time:  0.0024657249450683594
+speech embedding time: 7.2479248046875e-05
+get lm input: 8.7738037109375e-05
+infer time: 0.3458900451660156
+total time------: 0.34851598739624023
+cfm time:  0.0023279190063476562
+speech embedding time: 7.033348083496094e-05
+get lm input: 7.987022399902344e-05
+infer time: 0.28473377227783203
+total time------: 0.28721189498901367
+cfm time:  0.002360105514526367
+speech embedding time: 6.318092346191406e-05
+get lm input: 7.915496826171875e-05
+infer time: 0.34395360946655273
+total time------: 0.34645605087280273
+cfm time:  0.0025093555450439453
+speech embedding time: 7.724761962890625e-05
+get lm input: 8.273124694824219e-05
+infer time: 0.3800811767578125
+total time------: 0.3827505111694336
+cfm time:  0.002362966537475586
+speech embedding time: 6.580352783203125e-05
+get lm input: 8.034706115722656e-05
+infer time: 0.3376739025115967
+total time------: 0.3401830196380615
+cfm time:  0.0023255348205566406
+speech embedding time: 6.818771362304688e-05
+get lm input: 7.963180541992188e-05
+infer time: 0.32352542877197266
+total time------: 0.32599878311157227
+cfm time:  0.0023186206817626953
+speech embedding time: 6.246566772460938e-05
+get lm input: 7.653236389160156e-05
+infer time: 0.2970740795135498
+total time------: 0.2995316982269287
+cfm time:  0.003701925277709961
+speech embedding time: 6.318092346191406e-05
+get lm input: 7.605552673339844e-05
+infer time: 0.3876376152038574
+total time------: 0.3914787769317627
+cfm time:  0.0025436878204345703
+speech embedding time: 7.128715515136719e-05
+get lm input: 8.130073547363281e-05
+infer time: 0.3757631778717041
+total time------: 0.37845945358276367
+cfm time:  0.002382040023803711
+speech embedding time: 6.842613220214844e-05
+get lm input: 9.107589721679688e-05
+infer time: 0.3656284809112549
+total time------: 0.36817002296447754
+cfm time:  0.0023369789123535156
+speech embedding time: 7.557868957519531e-05
+get lm input: 7.867813110351562e-05
+infer time: 0.3878173828125
+total time------: 0.3903086185455322
+cfm time:  0.0023076534271240234
+speech embedding time: 7.033348083496094e-05
+get lm input: 7.867813110351562e-05
+infer time: 0.32506442070007324
+total time------: 0.32752108573913574
+cfm time:  0.002346515655517578
+speech embedding time: 7.390975952148438e-05
+get lm input: 7.939338684082031e-05
+infer time: 0.2789316177368164
+total time------: 0.2814314365386963
+cfm time:  0.002482175827026367
+speech embedding time: 6.651878356933594e-05
+get lm input: 7.796287536621094e-05

@@ -15,11 +15,106 @@
 # Modified from ESPnet(https://github.com/espnet/espnet)
 """Encoder self-attention layer definition."""
 
-from typing import Optional, Tuple
+from typing import Any, Callable, List, Optional, Tuple, Union
 
 import torch
-from torch import nn
+from torch import Tensor, nn
+from torch.nn import functional as F
+from cosyvoice.transformer.multihead_diffattn import MultiheadDiffAttn
+from cosyvoice.transformer.kernel.rms_norm import RMSNorm
 
+class DiffTransformerEncoderLayer(nn.Module):
+    """
+    Diff Transformer Encoder Layer replacing standard self-attention
+    with multi-head differential attention and RMSNorm.
+
+    Args:
+        size (int): Input and output dimension.
+        depth (int): Layer index for lambda initialization.
+        num_heads (int): Number of differential attention heads.
+        num_kv_heads (int, optional): Number of KV heads (for GQA). Defaults to num_heads.
+        feed_forward (nn.Module): Positionwise feed-forward network.
+        dropout_rate (float): Dropout probability.
+        normalize_before (bool): If True, apply RMSNorm before each sub-block.
+    """
+    def __init__(
+        self,
+        size: int,
+        depth: int,
+        num_heads: int,
+        num_kv_heads: int = None,
+        feed_forward: nn.Module = None,
+        dropout_rate: float = 0.1,
+        normalize_before: bool = True,
+    ):
+        super().__init__()
+        # Differential attention module
+        self.self_attn = MultiheadDiffAttn(
+            embed_dim=size,
+            depth=depth,
+            num_heads=num_heads,
+            num_kv_heads=num_kv_heads,
+        )
+        # Feed-forward network (e.g., PositionwiseFeedForward)
+        self.feed_forward = feed_forward
+        
+        self.norm1 = nn.LayerNorm(size, eps=1e-12)
+        self.norm2 = nn.LayerNorm(size, eps=1e-12)
+        
+        self.dropout = nn.Dropout(dropout_rate)
+
+        self.size = size
+        self.normalize_before = normalize_before
+
+    def forward(
+        self,
+        x: torch.Tensor,
+        mask: torch.Tensor,
+        rel_pos: tuple,
+        mask_pad: torch.Tensor = torch.ones((0, 0, 0), dtype=torch.bool),
+        att_cache: torch.Tensor = torch.zeros((0, 0, 0, 0)),
+        cnn_cache: torch.Tensor = torch.zeros((0, 0, 0, 0)),
+    ) -> tuple:
+        """
+        Forward pass for DiffTransformerEncoderLayer.
+
+        Args:
+            x (Tensor): Input tensor of shape (batch, time, size).
+            mask (Tensor): Attention mask of shape (batch, time, time).
+            rel_pos (tuple): Rotary embedding arguments.
+            mask_pad (Tensor): Padding mask (unused, for API compatibility).
+            att_cache (Tensor): Key/Value cache (unused here).
+            cnn_cache (Tensor): Convolution cache (unused here).
+
+        Returns:
+            Tuple containing:
+                - Output tensor (batch, time, size)
+                - Attention mask (unchanged)
+                - Updated att_cache (unchanged)
+                - Updated cnn_cache (unchanged)
+        """
+        residual = x
+        # Pre-norm if specified
+        if self.normalize_before:
+            x = self.norm1(x)
+        # Differential self-attention
+        x_att, new_att_cache = self.self_attn(x, rel_pos=rel_pos, attn_mask=mask, cache=att_cache)
+        x = residual + self.dropout(x_att)
+        # Post-norm
+        if not self.normalize_before:
+            x = self.norm1(x)
+
+        residual = x
+        # Feed-forward block
+        if self.normalize_before:
+            x = self.norm2(x)
+        x = residual + self.dropout(self.feed_forward(x))
+        if not self.normalize_before:
+            x = self.norm2(x)
+
+        fake_cnn_cache = torch.zeros((0, 0, 0), dtype=x.dtype, device=x.device)
+        # Return outputs, keeping caches for compatibility
+        return x, mask, new_att_cache, fake_cnn_cache
 
 class TransformerEncoderLayer(nn.Module):
     """Encoder layer module.
@@ -68,7 +163,7 @@ class TransformerEncoderLayer(nn.Module):
 
         Args:
             x (torch.Tensor): (#batch, time, size)
-            mask (torch.Tensor): Mask tensor for the input (#batch, time，time),
+            mask (torch.Tensor): Mask tensor for the input (#batch, time,time),
                 (0, 0, 0) means fake mask.
             pos_emb (torch.Tensor): just for interface compatibility
                 to ConformerEncoderLayer

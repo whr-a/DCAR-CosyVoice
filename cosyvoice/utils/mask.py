@@ -85,6 +85,36 @@ def subsequent_mask(
     mask = mask <= arange
     return mask
 
+def reverse_subsequent_mask(
+        size: int,
+        device: torch.device = torch.device("cpu"),
+) -> torch.Tensor:
+    """Create a reverse mask for subsequent steps (size, size).
+
+    This mask is the opposite of the subsequent_mask, where the lower triangle
+    and diagonal are 0, and the upper triangle is 1. It can be used in scenarios
+    where you want to block attention to previous steps but allow it to future steps.
+
+    Args:
+        size (int): size of mask
+        device (torch.device): "cpu" or "cuda" or torch.Tensor.device
+
+    Returns:
+        torch.Tensor: reverse mask
+
+    Examples:
+        >>> reverse_subsequent_mask(3)
+        tensor([[0, 1, 1],
+                [0, 0, 1],
+                [0, 0, 0]], dtype=torch.bool)
+    """
+    # 创建原始的后续掩码（下三角和对角线为1，上三角为0）
+    arange = torch.arange(size, device=device)
+    mask = arange.expand(size, size)
+    arange = arange.unsqueeze(-1)
+    original_mask = mask <= arange
+    
+    return ~original_mask  # 使用逻辑非操作符取反
 
 def subsequent_chunk_mask(
         size: int,

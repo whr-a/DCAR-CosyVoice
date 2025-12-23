@@ -1,0 +1,43 @@
+Run inference. Please make sure utt in tts_text is in prompt_data
+Namespace(config='conf/infer_0head.yaml', use_head=-1, seed=1, prompt_data='data/test-clean/parquet/data.list', prompt_utt2data='data/test-clean/parquet/utt2data.list', tts_text='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/transcriptions.json', qwen_pretrain_path=None, llm_model='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/exp/cosyvoice_0addhead/llm/torch_ddp/llm_ep20.pt', flow_model='../../../pretrained_models/CosyVoice-300M/flow.pt', hifigan_model='../../../pretrained_models/CosyVoice-300M/hift.pt', mode='zero_shot', result_dir='/hpc_stor03/sjtu_home/haoran.wang/Work/CosyVoice/examples/libritts/cosyvoice/exp/cosyvoice_0mtp_ep20_seed1_testtime/test-clean/zero_shot')
+[2025-05-21 08:06:26,748] [INFO] [real_accelerator.py:203:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[93m [WARNING] [0m async_io requires the dev libaio .so object and headers but these were not found.
+[93m [WARNING] [0m async_io: please install the libaio-dev package with apt
+[93m [WARNING] [0m If libaio is already installed (perhaps from source), try setting the CFLAGS and LDFLAGS environment variables to where it can be found.
+[93m [WARNING] [0m Please specify the CUTLASS repo directory as environment variable $CUTLASS_PATH
+[93m [WARNING] [0m sparse_attn requires a torch version >= 1.5 and < 2.0 but detected 2.7
+[93m [WARNING] [0m using untested triton version (3.3.0), only 1.0.0 is known to be compatible
+llmtoken:  1.5593993663787842 token2wav 0.5288417339324951
+rtf: 0.4268523154219961
+llmtoken:  0.9379878044128418 token2wav 0.5139319896697998
+rtf: 0.3352992578383979
+llmtoken:  0.8641810417175293 token2wav 0.3308262825012207
+rtf: 0.2611326448845141
+llmtoken:  0.9867174625396729 token2wav 0.3256819248199463
+rtf: 0.25491783252129185
+llmtoken:  1.0217576026916504 token2wav 0.3127260208129883
+rtf: 0.2503801012570973
+llmtoken:  0.9611728191375732 token2wav 0.3302581310272217
+rtf: 0.25856925381554496
+llmtoken:  0.9669702053070068 token2wav 0.33365774154663086
+rtf: 0.25460687718650166
+llmtoken:  0.9926519393920898 token2wav 0.332028865814209
+rtf: 0.2534481612118808
+llmtoken:  0.8040366172790527 token2wav 0.31073451042175293
+rtf: 0.26401477240620647
+llmtoken:  0.9967856407165527 token2wav 0.3201754093170166
+rtf: 0.25295703583343854
+llmtoken:  1.121025562286377 token2wav 0.33500170707702637
+rtf: 0.24690880071396795
+llmtoken:  0.9893803596496582 token2wav 0.3341360092163086
+rtf: 0.2522644906673791
+llmtoken:  0.9472429752349854 token2wav 0.3095278739929199
+rtf: 0.25351829528808595
+llmtoken:  0.8676884174346924 token2wav 0.3296387195587158
+rtf: 0.25939138150522123
+llmtoken:  1.0292434692382812 token2wav 0.33191823959350586
+rtf: 0.2536651393144333
+llmtoken:  0.9779846668243408 token2wav 0.3336343765258789
+rtf: 0.25287811992732623
+llmtoken:  0.8476951122283936 token2wav 0.32628536224365234
+rtf: 0.26108199804364846
