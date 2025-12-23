@@ -70,10 +70,10 @@ if __name__ == "__main__":
                         help='request mode')
     parser.add_argument('--tts_text',
                         type=str,
-                        default='你好，我是通义千问语音合成大模型，请问有什么可以帮您的吗？')
+                        default='Hello, this is a speech synthesis model. How can I help you today?')
     parser.add_argument('--spk_id',
                         type=str,
-                        default='中文女')
+                        default='female')
     parser.add_argument('--prompt_text',
                         type=str,
                         default='希望你以后能够做的比我还好呦。')

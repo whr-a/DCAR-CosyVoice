@@ -99,19 +99,6 @@ def main():
     all_start_time = time.time()
     with torch.no_grad():
         for _, batch in tqdm(enumerate(test_data_loader)):
-            # print("\n数据形状信息:")
-            # print(f"text_token.shape: {batch['text_token'].shape}")
-            # print(f"text_token_len.shape: {batch['text_token_len'].shape}")
-            # print(f"tts_text_token.shape: {batch['tts_text_token'].shape}")
-            # print(f"tts_text_token_len.shape: {batch['tts_text_token_len'].shape}")
-            # print(f"speech_token.shape: {batch['speech_token'].shape}")
-            # print(f"speech_token_len.shape: {batch['speech_token_len'].shape}")
-            # print(f"speech_feat.shape: {batch['speech_feat'].shape}")
-            # print(f"speech_feat_len.shape: {batch['speech_feat_len'].shape}")
-            # print(f"utt_embedding.shape: {batch['utt_embedding'].shape}")
-            # print(f"spk_embedding.shape: {batch['spk_embedding'].shape}")
-            # print(f"tts_index: {tts_index} (类型: {type(tts_index)})")
-            # print(1/0)
             utts = batch["utts"]
             uttid = batch["utts"][0]
             assert len(utts) == 1, "inference mode only support batchsize 1"

@@ -24,15 +24,15 @@ def contains_chinese(text):
 
 # replace special symbol
 def replace_corner_mark(text):
-    text = text.replace('²', '平方')
-    text = text.replace('³', '立方')
+    text = text.replace("\u00b2", "\u5e73\u65b9")
+    text = text.replace("\u00b3", "\u7acb\u65b9")
     return text
 
 
 # remove meaningless symbol
 def remove_bracket(text):
-    text = text.replace('（', '').replace('）', '')
-    text = text.replace('【', '').replace('】', '')
+    text = text.replace("\uff08", '').replace("\uff09", '')
+    text = text.replace("\u3010", '').replace("\u3011", '')
     text = text.replace('`', '').replace('`', '')
     text = text.replace("——", " ")
     return text
@@ -76,15 +76,15 @@ def split_paragraph(text: str, tokenize, lang="zh", token_max_n=80, token_min_n=
             return len(tokenize(_text)) < merge_len
 
     if lang == "zh":
-        pounc = ['。', '？', '！', '；', '：', '、', '.', '?', '!', ';']
+        pounc = ['\u3002', '\uff1f', '\uff01', '\uff1b', '\uff1a', '\u3001', '.', '?', '!', ';']
     else:
         pounc = ['.', '?', '!', ';', ':']
     if comma_split:
-        pounc.extend(['，', ','])
+        pounc.extend(['\uff0c', ','])
 
     if text[-1] not in pounc:
         if lang == "zh":
-            text += "。"
+            text += "\u3002"
         else:
             text += "."
 
@@ -94,7 +94,7 @@ def split_paragraph(text: str, tokenize, lang="zh", token_max_n=80, token_min_n=
         if c in pounc:
             if len(text[st: i]) > 0:
                 utts.append(text[st: i] + c)
-            if i + 1 < len(text) and text[i + 1] in ['"', '”']:
+            if i + 1 < len(text) and text[i + 1] in ['"', '\u201d']:
                 tmp = utts.pop(-1)
                 utts.append(tmp + text[i + 1])
                 st = i + 2

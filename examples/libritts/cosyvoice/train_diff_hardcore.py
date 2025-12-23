@@ -21,7 +21,7 @@ from cosyvoice.utils.train_utils import (
 def get_args() -> SimpleNamespace:
     args = SimpleNamespace()
     # ---- Training engine & model ----
-    args.train_engine      = "torch_ddp"    # 单卡也可以用 torch_ddp
+    args.train_engine      = "torch_ddp"    # Single GPU can also use torch_ddp
     args.model             = "llm"
     # ---- I/O & config ----
     args.config            = "conf/DIFcosyvoice.fromscratch.yaml"
@@ -36,7 +36,7 @@ def get_args() -> SimpleNamespace:
     args.pin_memory        = True
     # ---- AMP ----
     args.use_amp           = True
-    # ---- timeout (无分布式可忽略) ----
+    # ---- timeout (skip for non-distributed runs) ----
     args.timeout           = 60
     return args
 
@@ -56,22 +56,22 @@ def main():
                         stream=sys.stdout)
     logging.info("Single-GPU training start. Args:\n%s", args)
     override_dict = {k: None for k in ['llm', 'flow', 'hift', 'hifigan'] if k != args.model}
-    # 1. 加载配置
+    # 1. Load config
     with open(args.config, "r") as f:
         configs = load_hyperpyyaml(f, overrides=override_dict)
     configs["train_conf"].update(vars(args))
 
-    # 2. 数据 & DataLoader
+    # 2. Data & DataLoader
     train_ds, cv_ds, train_loader, cv_loader = \
         init_dataset_and_dataloader(args, configs, gan=False)
 
-    # 3. 检查 & 保存 config
+    # 3. Validate & save config
     configs = check_modify_and_save_config(args, configs)
 
     # 4. TensorBoard
     writer = init_summarywriter(args)
 
-    # 5. 模型 & checkpoint
+    # 5. Model & checkpoint
     model = configs[args.model]
     start_step, start_epoch = 0, -1
     if args.checkpoint and os.path.exists(args.checkpoint):
@@ -83,12 +83,12 @@ def main():
     # 6. GPU
     model = wrap_cuda_model(args, model)
 
-    # 7. 优化器 & scheduler
+    # 7. Optimizer & scheduler
     model, optim, sched, _, _ = init_optimizer_and_scheduler(
         args, configs, model, gan=False)
     sched.set_step(start_step)
 
-    # 8. 保存初始状态
+    # 8. Save initial state
     info = dict(**configs["train_conf"], step=start_step, epoch=start_epoch)
     save_model(model, "init", info)
 
@@ -102,10 +102,10 @@ def main():
     timeout = datetime.timedelta(seconds=args.timeout)
     real_pg = dist.new_group(backend="gloo", timeout=timeout)
     group_join = PGWithOptions(real_pg, timeout)
-    # 10. 正式训练循环（不再有 dist.barrier）
+    # 10. Training loop (no dist.barrier)
     for epoch in range(start_epoch + 1, max_epoch):
         executor.epoch = epoch
-        # train_one_epoc 的最后一个参数原来是 group_join，我们这里传 None
+        # The last arg used to be group_join; pass it here directly.
         executor.train_one_epoc(
             model, optim, sched,
             train_loader, cv_loader,
@@ -113,9 +113,9 @@ def main():
             scaler,
             group_join=group_join,
         )
-        logging.info(f"Epoch {epoch} закончился")
+        logging.info(f"Epoch {epoch} finished")
 
-    logging.info("Training 完成！")
+    logging.info("Training complete.")
 
 
 if __name__ == "__main__":

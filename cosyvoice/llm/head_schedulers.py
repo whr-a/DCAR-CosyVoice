@@ -12,7 +12,7 @@ from cosyvoice.transformer.attention import MultiHeadedAttention
 from cosyvoice.transformer.positionwise_feed_forward import PositionwiseFeedForward
 from cosyvoice.utils.common import IGNORE_ID
 from cosyvoice.utils.mask import make_pad_mask, subsequent_mask, reverse_subsequent_mask
-# 需要拆分导入
+# Optional import to avoid circular deps.
 # from cosyvoice.cli.model import CosyVoiceModel
 
 from cosyvoice.llm.llm import MultiheadTransformerLM, ResBlock
@@ -65,7 +65,7 @@ class BiasedPolicy(nn.Module):
 
         tri_mask = reverse_subsequent_mask(speech_max_len).unsqueeze(0)
         tri_mask = tri_mask.repeat(batch_size, 1, 1).to(device)
-        # 这里需要测试： mask的大小，hidden_states的大小
+        # TODO: verify mask shape against hidden_states.
         pos_emb = torch.zeros((0), dtype=torch.bool) # no use
 
         policy_hidden, test_mask, _, _ = self.res(

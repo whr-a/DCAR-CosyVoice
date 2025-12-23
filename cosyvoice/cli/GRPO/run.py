@@ -78,7 +78,7 @@ def infer_batch(out_range, save_dir, ckpt_dir, batch_size, batch_idx, group_size
         uttid = utts[0][0]
         text_token = batch["text_token"].to(device).squeeze(0)
         text_token_len = batch["text_token_len"].to(device).squeeze(0)
-        tts_index = batch["tts_index"]  # 非张量
+        tts_index = batch["tts_index"]  # non-tensor
         tts_text_token = batch["tts_text_token"].to(device).squeeze(0)
         tts_text_token_len = batch["tts_text_token_len"].to(device).squeeze(0)
         speech_token = batch["speech_token"].to(device).squeeze(0)
@@ -243,7 +243,7 @@ def sequences_log_probs(
     expand_actions = torch.zeros((b, logits.size(1)), dtype=x.dtype, device=x.device)
     expand_mask = torch.zeros((b, logits.size(1)), dtype=torch.bool, device=x.device)
     # start[0] = 0
-    # start[i] = start[i‑1] + (x[i‑1] + 1)
+    # start[i] = start[i-1] + (x[i-1] + 1)
     for i, action in enumerate(actions):    
         action = action.to(x.device)
         shift = torch.cat([torch.zeros(1, dtype=x.dtype, device=x.device),

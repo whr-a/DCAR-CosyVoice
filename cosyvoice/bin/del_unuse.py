@@ -17,16 +17,16 @@ def get_args():
 def main():
     args = get_args()
     print('Processing {}'.format(args.src_model))
-    # 加载单个模型
+    # Load a single model
     states = torch.load(args.src_model, map_location=torch.device('cpu'))
-    # 移除不需要的键
+    # Remove unused keys
     if 'step' in states:
         del states['step']
     if 'epoch' in states:
         del states['epoch']
 
     print('Saving to {}'.format(args.dst_model))
-    # 保存模型
+    # Save the model
     torch.save(states, args.dst_model)
 
 

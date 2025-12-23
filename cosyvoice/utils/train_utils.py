@@ -227,12 +227,12 @@ def cosyvoice_join(group_join, info_dict):
         #     dist.monitored_barrier(group=group_join,
         #                            timeout=group_join.options._timeout)
         try:
-            # 如果我们传进来的是 wrapper，就用它的 _pg；否则直接用它
+            # If group_join is a wrapper, use its _pg; otherwise use it directly.
             real_group = getattr(group_join, "_pg", group_join)
-            # timeout 存在 wrapper.options._timeout
+            # Wrapper timeout lives in wrapper.options._timeout.
             timeout = getattr(group_join, "options", None)
             if timeout is None:
-                # 回退到一个默认值
+                # Fall back to a default timeout.
                 from types import SimpleNamespace
                 timeout = SimpleNamespace(_timeout=datetime.timedelta(seconds=60))
             dist.monitored_barrier(

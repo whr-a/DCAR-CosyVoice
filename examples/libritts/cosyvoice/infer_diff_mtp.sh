@@ -7,7 +7,7 @@ stop_stage=4
 
 pretrained_model_dir=../../../pretrained_models/CosyVoice-300M
 
-# —— 新增 SEED 变量 —— #
+# -- Added SEED variable -- #
 SEED=42
 
 # inference
@@ -17,7 +17,7 @@ if [ ${stage} -le 4 ] && [ ${stop_stage} -ge 4 ]; then
     for use_head in {1..2}; do
       for mode in zero_shot; do
 
-        # 构造输出路径，包含 head 和 seed
+        # Build output path with head and seed
         RESULT_DIR=`pwd`/exp/diff_mtp/cosyvoice_diff_6mtp_use${use_head}_seed${SEED}/$x/$mode
         mkdir -p "$RESULT_DIR"
 

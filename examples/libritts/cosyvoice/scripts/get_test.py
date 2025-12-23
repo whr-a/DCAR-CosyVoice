@@ -3,11 +3,11 @@ import logging
 import shutil
 import json
 
-# 配置日志
+# Configure logging
 logging.basicConfig(level=logging.WARNING)
 logger = logging.getLogger(__name__)
 
-# 读取 infer.scp 文件获取所有 ID
+# Read infer.scp to get all IDs
 def get_ids_from_scp(scp_file_path):
     ids = []
     with open(scp_file_path, 'r', encoding='utf-8') as f:
@@ -16,7 +16,7 @@ def get_ids_from_scp(scp_file_path):
             ids.append(id_part)
     return ids
 
-# 根据 ID 生成 wav 文件路径
+# Build wav paths from IDs
 def generate_wav_path(id):
     base_dirs = [
         "/hpc_stor03/sjtu_home/haoran.wang/dataset/libritts/test-clean"
@@ -29,7 +29,7 @@ def generate_wav_path(id):
             return full_path
     return None
 
-# 获取转录文本
+# Get transcripts
 def get_transcription(wav):
     if wav is None:
         return None
@@ -53,22 +53,22 @@ def get_transcription(wav):
         logger.warning('No matching entry found for {} in {}'.format(utt, tsv_file_path))
     return content
 
-# 主函数
+# Main entry
 def main(scp_file_path, output_wav_dir, output_json_path):
-    # 创建输出 wav 目录
+    # Create output wav directory
     os.makedirs(output_wav_dir, exist_ok=True)
     ids = get_ids_from_scp(scp_file_path)
     transcription_dict = {}
     for id in ids:
         wav_path = generate_wav_path(id)
         if wav_path:
-            # 复制 wav 文件到指定目录
+            # Copy wav files to the target directory
             shutil.copy2(wav_path, os.path.join(output_wav_dir, os.path.basename(wav_path)))
-            # 获取转录文本
+            # Get transcripts
             transcription = get_transcription(wav_path)
             if transcription is not None:
                 transcription_dict[id] = [transcription]
-    # 保存转录文本到 json 文件
+    # Save transcripts to json file
     with open(output_json_path, 'w', encoding='utf-8') as f:
         json.dump(transcription_dict, f, ensure_ascii=False, indent=2)
 

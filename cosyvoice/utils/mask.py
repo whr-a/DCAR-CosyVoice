@@ -108,13 +108,13 @@ def reverse_subsequent_mask(
                 [0, 0, 1],
                 [0, 0, 0]], dtype=torch.bool)
     """
-    # 创建原始的后续掩码（下三角和对角线为1，上三角为0）
+    # Build the original subsequent mask (lower triangle and diagonal are 1, upper triangle is 0).
     arange = torch.arange(size, device=device)
     mask = arange.expand(size, size)
     arange = arange.unsqueeze(-1)
     original_mask = mask <= arange
     
-    return ~original_mask  # 使用逻辑非操作符取反
+    return ~original_mask  # Logical NOT to invert.
 
 def subsequent_chunk_mask(
         size: int,
